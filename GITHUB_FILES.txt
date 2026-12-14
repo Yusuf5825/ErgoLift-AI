@@ -1,4 +1,5 @@
 .gitattributes
+.github/workflows/ci.yml
 .gitignore
 GITHUB_FILES.txt
 README.md

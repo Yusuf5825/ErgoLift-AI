@@ -1,0 +1,7 @@
+# Source bytes contribute to stored analysis fingerprints.
+* -text whitespace=cr-at-eol
+*.py diff=python
+*.pt binary
+*.npz binary
+*.png binary
+*.mp4 binary

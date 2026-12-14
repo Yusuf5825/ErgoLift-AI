@@ -1,0 +1,50 @@
+{
+  "best_epoch": 13,
+  "training_seconds": 2.476530799991451,
+  "parameters": 25923,
+  "config": {
+    "input_size": 12,
+    "use_mask": false,
+    "seed": 2026,
+    "lr": 0.0005,
+    "weight_decay": 0.001,
+    "batch_size": 16,
+    "epochs": 50,
+    "patience": 15,
+    "model": "gru_attention",
+    "scheduler": "cosine",
+    "min_lr": 1e-05,
+    "min_epochs": 15,
+    "grad_clip": 1.0,
+    "label_smoothing": 0.05,
+    "experiment": "no_mask",
+    "selected_columns": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "selected_features": [
+      "knee_flexion",
+      "hip_flexion",
+      "trunk_inclination",
+      "thigh_inclination",
+      "hip_displacement",
+      "shoulder_displacement",
+      "wrist_relative_height",
+      "hip_velocity",
+      "shoulder_velocity",
+      "knee_angular_velocity",
+      "hip_angular_velocity",
+      "trunk_angular_velocity"
+    ]
+  }
+}

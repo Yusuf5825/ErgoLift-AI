@@ -1,0 +1,18 @@
+{
+  "model": "angles_only",
+  "seed": 7,
+  "primary": true,
+  "parameters": 25155,
+  "checkpoint_bytes": 105038,
+  "checkpoint_sha256": "ae8fe2a93e8dd36997aebbf4d48b4180cc0e3ab3c1a582ef90aaa885c9be5363",
+  "cpu_ms": 1.8600499897729605,
+  "cpu_p95_ms": 2.3951599971042015,
+  "gpu_ms": 0.9844500018516555,
+  "gpu_p95_ms": 4.1659300011815485,
+  "n": 23,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "macro_f1": 1.0,
+  "loss": 0.14873692393302917
+}

@@ -1,0 +1,11 @@
+{
+  "reviewed": 151,
+  "usable": 151,
+  "label_changes": 1,
+  "pending_quality": 87,
+  "split_counts": {
+    "train": 106,
+    "test": 23,
+    "val": 22
+  }
+}

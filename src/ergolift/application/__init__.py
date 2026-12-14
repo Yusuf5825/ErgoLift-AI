@@ -1,0 +1,1 @@
+"""ErgoLift application."""

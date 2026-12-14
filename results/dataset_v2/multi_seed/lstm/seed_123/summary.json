@@ -1,0 +1,21 @@
+{
+  "best_epoch": 58,
+  "training_seconds": 5.668604800011963,
+  "parameters": 25347,
+  "config": {
+    "input_size": 24,
+    "use_mask": true,
+    "seed": 123,
+    "lr": 0.001,
+    "weight_decay": 0.001,
+    "batch_size": 16,
+    "epochs": 100,
+    "patience": 25,
+    "model": "lstm",
+    "scheduler": "cosine",
+    "min_lr": 1e-05,
+    "min_epochs": 30,
+    "grad_clip": 1.0,
+    "label_smoothing": 0.0
+  }
+}

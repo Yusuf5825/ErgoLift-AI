@@ -3,7 +3,9 @@
 GITHUB_FILES.txt
 README.md
 REFACTOR_REPORT.md
+Setup_ErgoLift.ps1
 Start_ErgoLift.ps1
+THIRD_PARTY_NOTICES.md
 benchmark_data/classification_reports.json
 benchmark_data/primary_model.json
 benchmark_data/test_runs.csv
@@ -26,8 +28,11 @@ docs/history/README_HOI_V61.md
 docs/history/README_MOTION_LAB.md
 docs/history/README_TRACKING_V4.md
 docs/history/README_V2.md
+docs/screenshots/model-comparison.png
+docs/screenshots/sync-player.png
 notebooks/13_final_test_analysis.py
 requirements-research.txt
+requirements-torch.txt
 requirements.txt
 research/notebooks/01_data_analysis.ipynb
 research/notebooks/01b_dataset_integration.ipynb
@@ -466,5 +471,6 @@ tests/test_action_verifier_v61.py
 tests/test_adaptive_detection.py
 tests/test_person_tracker.py
 tests/ui.py
+tests/validate_repository.py
 tests/weights.py
 tools/artifacts.py

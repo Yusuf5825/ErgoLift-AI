@@ -13,20 +13,19 @@ from ergolift.reporting.benchmark_report import aggregate,display,comparison_cha
 def show(lib,device):
     st.title('Model laboratuvarı')
     st.caption('Dataset V2 · 12 model varyantı · 5 seed · 60 eğitim deneyi')
-    missing = [name for name in ('validation_runs.csv', 'test_runs.csv', 'test_predictions.csv', 'group_metrics.csv') if not (DATA / name).is_file()]
+    required = ('validation_runs.csv', 'test_runs.csv', 'classification_reports.json')
+    missing = [name for name in required if not (DATA / name).is_file()]
     if missing:
-        summaries = [DATA/'validation_summary.csv', DATA/'test_summary.csv']
-        if all(path.is_file() for path in summaries):
-            validation, test = [pd.read_csv(path) for path in summaries]
-            frame = validation[['model', 'f1_mean', 'f1_std']].merge(
-                test[['model', 'f1_mean', 'f1_std']], on='model',
-                suffixes=('_validation', '_test'), validate='one_to_one')
-            st.metric('Model varyantı', len(frame))
-            st.caption('Beş seed üzerinden macro F1 ortalaması ve standart sapması. Test kümesi 23 klip içerir.')
-            st.dataframe(frame, hide_index=True, width='stretch')
-        st.info('Model laboratuvarı için yerel araştırma dosyaları gerekli. README kurulum bölümüne bakın. Eksik dosyalar — ' + ', '.join(missing))
+        st.error('Depo dosyaları eksik — ' + ', '.join(missing))
         return
-    v,t,p=read_data(); a=aggregate(v,t); rep=representatives(v)
+    if (DATA / 'test_predictions.csv').is_file():
+        v, t, p = read_data()
+    else:
+        v = pd.read_csv(DATA / 'validation_runs.csv')
+        t = pd.read_csv(DATA / 'test_runs.csv')
+        p = None
+        st.info('Özel test tahminleri bu pakette yok. Deney özetleri, eğitim eğrileri ve kendi arşiv videolarınızla karşılaştırma kullanılabilir.')
+    a=aggregate(v,t); rep=representatives(v)
     primary=t[(t.model==PRIMARY[0])&(t.seed==PRIMARY[1])].iloc[0]; best=a.loc[a.test_f1.idxmax()]
     x,y,z=st.columns(3); x.metric('Model varyantı',12); y.metric('Ana checkpoint · test F1',f'{100*primary.macro_f1:.2f}%'); z.metric('En yüksek ortalama test F1',f'{100*best.test_f1:.2f}%',help=NAMES[best.model])
     st.info('Ana oynatıcı: GRU + Attention / Angles Only / seed 7. Bu seçim validation ile yapıldı. Diğer modeller yalnızca karşılaştırma içindir.')
@@ -37,9 +36,10 @@ def show(lib,device):
         fig=comparison_chart(a); st.pyplot(fig); plt.close(fig)
         st.caption('5 seed ortalaması ± standart sapma. F1, accuracy, precision ve recall tabloda yüzde cinsindedir. Test 23 video / 2 katılımcı; ham video tespit başarısı değildir.')
         st.dataframe(display(a),hide_index=True,width='stretch')
-        st.subheader('Her teknik için yakalama oranı (Recall)')
-        fig=class_chart(p); st.pyplot(fig); plt.close(fig)
-        st.caption('Özellikle Semi-squat için hangi modellerin daha başarılı olduğu burada görülebilir.')
+        if p is not None:
+            st.subheader('Her teknik için yakalama oranı (Recall)')
+            fig=class_chart(p); st.pyplot(fig); plt.close(fig)
+            st.caption('Özellikle Semi-squat için hangi modellerin daha başarılı olduğu burada görülebilir.')
         st.subheader('Hız ve model boyutu')
         fig=efficiency_chart(a); st.pyplot(fig); plt.close(fig)
         st.caption('CPU/GPU: önceki deneyde ölçülen sınıflandırıcı ileri besleme süresi. Pose ve nesne algılama dahil değildir.')
@@ -56,7 +56,14 @@ def show(lib,device):
         c1,c2,c3,c4=st.columns(4); c1.metric('Validation F1',f'{vv.macro_f1:.2%}'); c2.metric('Test F1',f'{q.macro_f1:.2%}'); c3.metric('Parametre',f'{int(q.parameters):,}'); c4.metric('GPU',f'{q.gpu_ms:.3f} ms')
         left,right=st.columns(2)
         with left:
-            fig=confusion_chart(p,m,s); st.pyplot(fig); plt.close(fig)
+            if p is None:
+                records = json.loads((DATA/'classification_reports.json').read_text(encoding='utf8'))
+                matrix = next(x['confusion_matrix'] for x in records if x['model']==m and x['seed']==s)
+                labels = ['Squat', 'Semi-squat', 'Stoop']
+                st.caption('Karışıklık matrisi · satır gerçek, sütun tahmin')
+                st.dataframe(pd.DataFrame(matrix, index=labels, columns=labels))
+            else:
+                fig=confusion_chart(p,m,s); st.pyplot(fig); plt.close(fig)
         with right:
             reports=json.loads((DATA/'classification_reports.json').read_text(encoding='utf-8')); rr=next(x for x in reports if x['model']==m and x['seed']==s)['classification_report']; st.dataframe(pd.DataFrame({k:rr[k] for k in ['squat','semi_squat','stoop']}).T.round(3),width='stretch')
         hist_path=__import__('model_benchmark').checkpoint_path(m,s).parent/'history.csv'
@@ -69,7 +76,10 @@ def show(lib,device):
         with st.expander('Tüm seed sonuçları (60 checkpoint)'):
             st.dataframe(display(v),hide_index=True,width='stretch'); st.dataframe(display(t.drop(columns=['checkpoint_sha256'])),hide_index=True,width='stretch')
         with st.expander('Kaynak / kamera / katılımcı kırılımları'):
-            g=pd.read_csv(DATA/'group_metrics.csv'); st.dataframe(display(g[(g.model==m)&(g.seed==s)]),hide_index=True,width='stretch'); st.caption('Alt gruplarda bazı sınıflar bulunmayabilir; grup F1 sadece gerçek etiketi mevcut sınıflarda hesaplanmıştır.')
+            if not (DATA/'group_metrics.csv').is_file():
+                st.caption('Alt grup kayıtları yalnızca izinli araştırma paketindedir.')
+            else:
+                g=pd.read_csv(DATA/'group_metrics.csv'); st.dataframe(display(g[(g.model==m)&(g.seed==s)]),hide_index=True,width='stretch'); st.caption('Alt gruplarda bazı sınıflar bulunmayabilir; grup F1 sadece gerçek etiketi mevcut sınıflarda hesaplanmıştır.')
     with video_tab:
         st.subheader('Aynı video, aynı hareketler, farklı sınıflandırıcılar')
         st.write('Arşivdeki iskeletler ve nesne kararları tekrar kullanılır. Yalnızca sınıflandırıcılar çalışır; ana video ve sonuçları değişmez.')
@@ -100,6 +110,9 @@ def show(lib,device):
         else: st.info('Video analizi yapıldıktan sonra arşivden seçip karşılaştırabilirsin.')
     with diversity: decision_page.show(v,t,p,video,device)
     with verify: audit_result=decision_page.verification(t,p,device)
+    if p is None:
+        st.caption('Test örneği bazlı PDF ve ZIP için izinli test tahminleri gereklidir.')
+        return
     st.divider(); st.subheader('Rapor ve deney verileri')
     st.caption('PDF; 12 model, 60 checkpoint, sınıf bazlı performans, karşılaştırma grafikleri, temsilci seed confusion matrix’leri ve varsa seçili video tahminleri. CSV ZIP ham ölçümleri içerir.')
     # Generate on demand; invalidate the download when the report scope changes.

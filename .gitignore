@@ -69,3 +69,5 @@ runs/
 REFACTOR_PLAN.md
 
 !results/dataset_v2/**/summary.json
+
+.assets-*/

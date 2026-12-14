@@ -18,8 +18,11 @@ def panel(d,key):
 
 def show(v,t,p,video,device):
     st.subheader('Karar farklılığı analizi')
-    mode=st.radio('Checkpoint kapsamı',['12 validation temsilcisi','60 checkpoint'],horizontal=True,key='diversity_scope')
-    d=decisions(p,v if mode.startswith('12') else None); panel(d,'test_hard_sample')
+    if p is not None:
+        mode=st.radio('Checkpoint kapsamı',['12 validation temsilcisi','60 checkpoint'],horizontal=True,key='diversity_scope')
+        d=decisions(p,v if mode.startswith('12') else None); panel(d,'test_hard_sample')
+    else:
+        st.caption('Test uyum matrisi için özel tahminler gerekir. Arşiv karşılaştırması aşağıda gösterilir.')
     a=aggregate(v,t); a['test_minus_val_pp']=100*(a.test_f1-a.val_f1)
     st.subheader('Başarı, hız ve genelleme farkı'); fig=tradeoff(a); st.pyplot(fig); plt.close(fig)
     from model_benchmark import NAMES
@@ -32,7 +35,9 @@ def verification(t,p,device):
     if device == 'cpu':
         st.info('Referans olasılıklar CUDA ile üretildi. CPU üzerinde sayısal farklar görülebilir. Kayıtlı toleransla karşılaştırmak için CUDA seçin.')
     st.subheader('Checkpoint ve test tekrar doğrulaması'); st.caption('Yerel ağırlıklar SHA-256, mimari, giriş ve özellik sırası bakımından kontrol edilir. İsteğe bağlı tekrar çıkarım kayıtlı 23 normalize test örneğini kullanır; ham video veya scaler yeniden üretimi değildir.')
-    replay=st.checkbox('23 test örneğini tüm 60 checkpoint ile yeniden çalıştır',value=True)
+    from model_benchmark import ROOT
+    available = p is not None and (ROOT/'data/dataset_v2/normalized/test.npz').is_file()
+    replay=st.checkbox('23 test örneğini tüm 60 checkpoint ile yeniden çalıştır',value=available,disabled=not available)
     if st.button('Checkpoint doğrulamasını başlat'):
         bar=st.progress(0.)
         try: st.session_state['checkpoint_audit']=audit(t,p,replay,device,lambda x:bar.progress(x))

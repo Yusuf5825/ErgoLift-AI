@@ -34,7 +34,8 @@ with st.sidebar:
     st.header('Motion Lab')
     page=st.radio('Sayfa',['Hareket analizi','Model laboratuvarı'],key='motion_page')
     with st.expander('Gelişmiş ayarlar'):
-        device=st.selectbox('Cihaz',['cuda','cpu'])
+        import torch
+        device=st.selectbox('Cihaz',['cuda','cpu'] if torch.cuda.is_available() else ['cpu'])
         weights=st.selectbox('Pose modeli',['yolo26m-pose.pt','yolo26n-pose.pt'],format_func=lambda x:'Ayrıntılı · YOLO26m' if '26m' in x else 'Hızlı · YOLO26n')
         adaptive=st.checkbox('Kişi / el odaklı nesne tespiti',value=True)
 
@@ -69,7 +70,8 @@ try:
                   and (not name.endswith('-pose.pt') or name == weights)]
         missing = [name for name in needed if not (ROOT/name).is_file()]
         if missing:
-            st.warning('Yeni analiz için eksik yerel dosyalar — ' + ', '.join(missing))
+            st.warning('Yeni analiz için eksik dosyalar — ' + ', '.join(missing))
+            st.code('python tools/artifacts.py --download --group app')
             st.stop()
         raw=uploaded.getvalue() if uploaded is not None else None
         fingerprint=hashlib.sha256(raw).hexdigest() if raw is not None else digest(local)

@@ -2,656 +2,3043 @@
   "data/dataset_v2/normalized/scaler.npz": {
     "group": "app",
     "sha256": "b71d193b56f43f369677377d5f6f6821839a80a87d3fd52b350f1086f0781809",
-    "bytes": 954
+    "bytes": 954,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/angles_only/seed_7/best.pt": {
     "group": "app",
     "sha256": "ae8fe2a93e8dd36997aebbf4d48b4180cc0e3ab3c1a582ef90aaa885c9be5363",
-    "bytes": 105038
+    "bytes": 105038,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "yolo26n-pose.pt": {
     "group": "app",
     "sha256": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9",
-    "bytes": 7878574
+    "bytes": 7878574,
+    "source": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-pose.pt",
+    "policy": "ultralytics",
+    "access": "download"
   },
   "yolo26m-pose.pt": {
     "group": "app",
     "sha256": "2fbf16367022256a226035695c5c389384c6706e8bb8ab8fcd0e7976f05443c4",
-    "bytes": 49036866
+    "bytes": 49036866,
+    "source": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-pose.pt",
+    "policy": "ultralytics",
+    "access": "download"
   },
   "yolov8s-worldv2.pt": {
     "group": "app",
     "sha256": "9b2c17ab6124a913e9b3a5c170617920d91b0f01111a8479da69f00e2cf27792",
-    "bytes": 25923032
+    "bytes": 25923032,
+    "source": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolov8s-worldv2.pt",
+    "policy": "ultralytics",
+    "access": "download"
   },
   "weights/clip/ViT-B-32.pt": {
     "group": "app",
     "sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
-    "bytes": 353976522
+    "bytes": 353976522,
+    "source": "https://openaipublic.azureedge.net/clip/models/40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af/ViT-B-32.pt",
+    "policy": "clip",
+    "access": "download"
   },
   "benchmark_data/group_metrics.csv": {
     "group": "benchmark",
     "sha256": "2db3aef5182612c7f01915d2cf4238060c9aade203e2c7f545e01a92a0d2c391",
-    "bytes": 38513
+    "bytes": 38513,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "benchmark_data/test_predictions.csv": {
     "group": "benchmark",
     "sha256": "758a95934021b0f5dbc9714b46eac5e03c02f796ebe0a1ff70b902a915d1e03a",
-    "bytes": 151485
+    "bytes": 151485,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "data/dataset_v2/normalized/test.npz": {
     "group": "benchmark",
     "sha256": "4f7907d0c37ef7258e8c50e1055c762d905262e7aa1ef7cf5bd8f1d7905d439e",
-    "bytes": 64957
+    "bytes": 64957,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/angles_only/seed_123/best.pt": {
     "group": "benchmark",
     "sha256": "900194fac540d32bee5f602eff919f108a08ec309b1808ebb87e888acfa80105",
-    "bytes": 105038
+    "bytes": 105038,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/angles_only/seed_2026/best.pt": {
     "group": "benchmark",
     "sha256": "23b6247cd4ddfcaa44c5d6b5c1497be98d95e1ea54dbbe609d3a19203bbced1d",
-    "bytes": 105038
+    "bytes": 105038,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/angles_only/seed_42/best.pt": {
     "group": "benchmark",
     "sha256": "8acacc3a3c0d17d1c827b7dd3380f8ed8e7d2a3a93f3114ee68f62e214970c14",
-    "bytes": 105038
+    "bytes": 105038,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/angles_only/seed_99/best.pt": {
     "group": "benchmark",
     "sha256": "0bfafd3a89211b90166df5fc1fa653ef324994c5f44253c0a6745a0e850a873d",
-    "bytes": 105038
+    "bytes": 105038,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/baseline/seed_123/best.pt": {
     "group": "benchmark",
     "sha256": "71891feb706c13bdfbf44580b3698bbb770154e72be6af4d56baef7959652ae1",
-    "bytes": 117774
+    "bytes": 117774,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/baseline/seed_2026/best.pt": {
     "group": "benchmark",
     "sha256": "103d0168f426d006e529b23e3c0d562e33c66d839510bb2db674a19d08ccd255",
-    "bytes": 117774
+    "bytes": 117774,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/baseline/seed_42/best.pt": {
     "group": "benchmark",
     "sha256": "24b7a1b62e5ba968e0585de8a172d17fe1e65f7f0094b251d0a8f82b6e59188a",
-    "bytes": 117774
+    "bytes": 117774,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/baseline/seed_7/best.pt": {
     "group": "benchmark",
     "sha256": "0924a4875bc829b40c67424aaa62ceda77ffeee474ed8500aabd1ee31074d305",
-    "bytes": 117774
+    "bytes": 117774,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/baseline/seed_99/best.pt": {
     "group": "benchmark",
     "sha256": "bb1741e81d15f99810f4fcfb884da0d9135c2652c3806be679475a153e93727b",
-    "bytes": 117774
+    "bytes": 117774,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/no_attention/seed_123/best.pt": {
     "group": "benchmark",
     "sha256": "ff9a602406877ee4929248b60d3f2f15fb74079da03846138ceac634f21b3d23",
-    "bytes": 99875
+    "bytes": 99875,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/no_attention/seed_2026/best.pt": {
     "group": "benchmark",
     "sha256": "32743bee951026f88810433c3151c24fbb4984235e5bc126b79f364e61e7da59",
-    "bytes": 99875
+    "bytes": 99875,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/no_attention/seed_42/best.pt": {
     "group": "benchmark",
     "sha256": "44450ef7c675762229e29480bd8f7435d7ebb4ed18c6fe5d430db42203cbb859",
-    "bytes": 99875
+    "bytes": 99875,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/no_attention/seed_7/best.pt": {
     "group": "benchmark",
     "sha256": "7708ca6c4a3100f0c6af6a161bf994394dce1289a56ceea66225760aabb804e2",
-    "bytes": 99875
+    "bytes": 99875,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/no_attention/seed_99/best.pt": {
     "group": "benchmark",
     "sha256": "0ec546339b2723c691c92d5803bda3553d5224a6c78cdec59584ceb10e81bd68",
-    "bytes": 99875
+    "bytes": 99875,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/no_knee/seed_123/best.pt": {
     "group": "benchmark",
     "sha256": "3281485af2e77e2ffb5f7d659d9f6e6f989bba338e7c1bdb8f00a5d9d62798cc",
-    "bytes": 114574
+    "bytes": 114574,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/no_knee/seed_2026/best.pt": {
     "group": "benchmark",
     "sha256": "7df3981ccd5c104b8ace43d1e6a1fc654fc3d01238ef7d6941ecc1446dd901d1",
-    "bytes": 114574
+    "bytes": 114574,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/no_knee/seed_42/best.pt": {
     "group": "benchmark",
     "sha256": "2f44abcf0ea82c4941e922ab77aa89e86ddde8d15a40f0d1d8d4fdb993952ea2",
-    "bytes": 114574
+    "bytes": 114574,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/no_knee/seed_7/best.pt": {
     "group": "benchmark",
     "sha256": "a5ed09779678067cdc420b7f1bb4e0f46e163208b6b6ad55640b0220495162ff",
-    "bytes": 114574
+    "bytes": 114574,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/no_knee/seed_99/best.pt": {
     "group": "benchmark",
     "sha256": "d8352e05883f34cd8f0e4c63bbcd8f5fc7163578aafe9f3bea3262c3b2b37535",
-    "bytes": 114574
+    "bytes": 114574,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/no_mask/seed_123/best.pt": {
     "group": "benchmark",
     "sha256": "4ef7828df14f69bad1b7fcb10d10b85282f2050e7d6d7295a1c298fabe96f5b3",
-    "bytes": 108174
+    "bytes": 108174,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/no_mask/seed_2026/best.pt": {
     "group": "benchmark",
     "sha256": "31ed16c0530ed24a1bf0aad9cf5eb48fa1b89efec9204b0ee3cab7defe51d540",
-    "bytes": 108174
+    "bytes": 108174,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/no_mask/seed_42/best.pt": {
     "group": "benchmark",
     "sha256": "3e039056e37a34c02b9b1cc80e67308aebddafdd300e29f1dc1d83e490045787",
-    "bytes": 108174
+    "bytes": 108174,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/no_mask/seed_7/best.pt": {
     "group": "benchmark",
     "sha256": "4e8373081a2c49cde010d1e1cc366944a7d88679886f32aeada5a573f4774a35",
-    "bytes": 108174
+    "bytes": 108174,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/no_mask/seed_99/best.pt": {
     "group": "benchmark",
     "sha256": "bbb22c0e4b0500e4dbed1616ab5bbd7d1b66ba98641fb6f547eb801f48f0bcf7",
-    "bytes": 108174
+    "bytes": 108174,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/no_velocity/seed_123/best.pt": {
     "group": "benchmark",
     "sha256": "dcdba1c55b9184daca3af89efbaad2d913469cfc5f7053209e7d64dcd078d240",
-    "bytes": 109774
+    "bytes": 109774,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/no_velocity/seed_2026/best.pt": {
     "group": "benchmark",
     "sha256": "4efa9d1efb0335c700f5d04ff0e5470dd0cfdc4d10846cf5e68ad84d7160a79e",
-    "bytes": 109774
+    "bytes": 109774,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/no_velocity/seed_42/best.pt": {
     "group": "benchmark",
     "sha256": "da8391d8e5150ec4b0a3e4fa38c36abcbf7c66091e83ef3ba18b4018dfbd2c98",
-    "bytes": 109774
+    "bytes": 109774,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/no_velocity/seed_7/best.pt": {
     "group": "benchmark",
     "sha256": "cd88d32f3ab79baa8092bb95baf2356d0ec7bd86714f5315651da9233366dd5f",
-    "bytes": 109774
+    "bytes": 109774,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/ablation/no_velocity/seed_99/best.pt": {
     "group": "benchmark",
     "sha256": "28baf425d2e3e3e7bbc06933cfda107a3c47a53261da0698ed4f7c9179b48158",
-    "bytes": 109774
+    "bytes": 109774,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/lstm/seed_123/best.pt": {
     "group": "benchmark",
     "sha256": "c38e227d8ae3897787c5860c15ef5a333166434fe073822b7e997902e3bc41c0",
-    "bytes": 104739
+    "bytes": 104739,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/lstm/seed_2026/best.pt": {
     "group": "benchmark",
     "sha256": "6068ee4061e0d21af877454c70278edff581230dddc2094685d642385f7ec79d",
-    "bytes": 104739
+    "bytes": 104739,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/lstm/seed_42/best.pt": {
     "group": "benchmark",
     "sha256": "12d82cc17b58d6cd73de817cc49330f461f7e9363e1b4e240f89ef80fb4135a8",
-    "bytes": 104739
+    "bytes": 104739,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/lstm/seed_7/best.pt": {
     "group": "benchmark",
     "sha256": "e5372e2865683f965bdd0419a36dec29f95e1cb8193576e062201655146ef20a",
-    "bytes": 104739
+    "bytes": 104739,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/lstm/seed_99/best.pt": {
     "group": "benchmark",
     "sha256": "3069bbbdf8d7b296c1369c9fe74b5bcfc5894bf1b1f1b5d1186cbfe1ac499d9f",
-    "bytes": 104739
+    "bytes": 104739,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/lstm_v2/seed_123/best.pt": {
     "group": "benchmark",
     "sha256": "f6a39ffa79c0ef2724a04c23079d72bccd8cfd43535010073189cff669bda6ad",
-    "bytes": 122147
+    "bytes": 122147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/lstm_v2/seed_2026/best.pt": {
     "group": "benchmark",
     "sha256": "0a62d70c17a782840eb7075c9de2a6f4dd4e82bceeeedd8154e3f1730c6f7308",
-    "bytes": 122147
+    "bytes": 122147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/lstm_v2/seed_42/best.pt": {
     "group": "benchmark",
     "sha256": "c3641123cd3082e9c67e2560514d9ce557fefe21302558abc6e0bd7f495cdd72",
-    "bytes": 122147
+    "bytes": 122147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/lstm_v2/seed_7/best.pt": {
     "group": "benchmark",
     "sha256": "68a298bcb1a4743c18d8ff9f474f220e4538bb95fd191cb392fb31c16821b669",
-    "bytes": 122147
+    "bytes": 122147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/lstm_v2/seed_99/best.pt": {
     "group": "benchmark",
     "sha256": "e38734a0af1442f5d5255214a5da4dd4061d3e7016aae100f2cd052ace6f813d",
-    "bytes": 122147
+    "bytes": 122147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/lstm_v3/seed_123/best.pt": {
     "group": "benchmark",
     "sha256": "e0d1aedc1e33e5d177617fc9cff19e4e19fcd2cfaff96cd94f0b0694fbdbcb89",
-    "bytes": 122147
+    "bytes": 122147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/lstm_v3/seed_2026/best.pt": {
     "group": "benchmark",
     "sha256": "56ac397ca5a8157e8ae6c5fb89b3a2bc0df7fa1b04ec67a4d91da2a95ab23eda",
-    "bytes": 122147
+    "bytes": 122147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/lstm_v3/seed_42/best.pt": {
     "group": "benchmark",
     "sha256": "b61352cd9f2f876028e7e8305b848cd4ec11c51e74092f42ecba37c0fd8300aa",
-    "bytes": 122147
+    "bytes": 122147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/lstm_v3/seed_7/best.pt": {
     "group": "benchmark",
     "sha256": "420da8e981310f3f5fabb3c78743993384bc835c8a1307d3d473ce14f5152e44",
-    "bytes": 122147
+    "bytes": 122147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/lstm_v3/seed_99/best.pt": {
     "group": "benchmark",
     "sha256": "8dd0e55a930be1a1318ea884295257f452ed2e7413d6b6d4b2359c9becf52038",
-    "bytes": 122147
+    "bytes": 122147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/mlp/seed_123/best.pt": {
     "group": "benchmark",
     "sha256": "af939bfc6c31e7d254e1735f2d9a421736cd67bd325071dd4c842c32e40b5de8",
-    "bytes": 785346
+    "bytes": 785346,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/mlp/seed_2026/best.pt": {
     "group": "benchmark",
     "sha256": "aaab8d813439b7f869845f9fedb77af2575b012681b76701c1586009aaeb8e30",
-    "bytes": 785346
+    "bytes": 785346,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/mlp/seed_42/best.pt": {
     "group": "benchmark",
     "sha256": "03ea71bc0045a4178c1ea7fe660740ba5142b64bf4ff9e11d5d0d1ac5a83a9a7",
-    "bytes": 785346
+    "bytes": 785346,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/mlp/seed_7/best.pt": {
     "group": "benchmark",
     "sha256": "8ea2fd3306111b257e2d0c7ee0a8ae90ae82188aca1781e33bb117e0a8ae782f",
-    "bytes": 785346
+    "bytes": 785346,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/mlp/seed_99/best.pt": {
     "group": "benchmark",
     "sha256": "1a0698d0366880b55e4763034f0e54104888088af473bfca236a3664fa31741f",
-    "bytes": 785346
+    "bytes": 785346,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/mlp_v2/seed_123/best.pt": {
     "group": "benchmark",
     "sha256": "7e8b9ea5380ca796de0e4d997c90e2f8f6bfa5172c10e0e11dadeef767431a5f",
-    "bytes": 382158
+    "bytes": 382158,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/mlp_v2/seed_2026/best.pt": {
     "group": "benchmark",
     "sha256": "b5b2f45d1cf1f1ca6c00a2fee998b3dc20f744fe60183f9418cb6e108a62d492",
-    "bytes": 382158
+    "bytes": 382158,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/mlp_v2/seed_42/best.pt": {
     "group": "benchmark",
     "sha256": "07c621699f40103b6650e7ea49d35b49e5797c8619831f3f69e1543d11d0df5d",
-    "bytes": 382158
+    "bytes": 382158,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/mlp_v2/seed_7/best.pt": {
     "group": "benchmark",
     "sha256": "6c636d70c53d191196fa4d1b5b1eb1418f09670adf84aa9a3bc6ecd6ccd1eecb",
-    "bytes": 382158
+    "bytes": 382158,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/mlp_v2/seed_99/best.pt": {
     "group": "benchmark",
     "sha256": "6ba6e9676d76bb038dbb82c9e9020ba7221d469e6720c66c7846727cffa791a4",
-    "bytes": 382158
+    "bytes": 382158,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/mlp_v3/seed_123/best.pt": {
     "group": "benchmark",
     "sha256": "72fa33ddf03d5b92a42167d350eb99cb61e75aa89556d6e1e8bbece3bffc2816",
-    "bytes": 382158
+    "bytes": 382158,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/mlp_v3/seed_2026/best.pt": {
     "group": "benchmark",
     "sha256": "65adef26fe41ccc704f9270847563f0fd37836d370504e80f0fe958e84c7da48",
-    "bytes": 382158
+    "bytes": 382158,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/mlp_v3/seed_42/best.pt": {
     "group": "benchmark",
     "sha256": "f6d96160154a4151c95eabbe9a52b0218f7149f40d68127f077ac30e0b07064f",
-    "bytes": 382158
+    "bytes": 382158,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/mlp_v3/seed_7/best.pt": {
     "group": "benchmark",
     "sha256": "3c7cb4cd2458e6c91be68f14835a3f063afd15246d673ad65c12b1c14fb94a11",
-    "bytes": 382158
+    "bytes": 382158,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "results/dataset_v2/multi_seed/mlp_v3/seed_99/best.pt": {
     "group": "benchmark",
     "sha256": "0e91afd064b25d69a60e26895b0eda8bb56357c3ff9e02eb9ca926cd45493689",
-    "bytes": 382158
+    "bytes": 382158,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/releases/download/models-v1/ErgoLift-Models-v1.zip",
+    "policy": "trained",
+    "access": "release",
+    "archive_sha256": "7b307629f6450ee5ba2996f665f2515c01863c4e36e7b6a403f881aef4455773",
+    "archive_bytes": 11671201
   },
   "data/dataset_v2/splits/split_manifest.csv": {
     "group": "research",
     "sha256": "9e4a38a09e1732aea9dc72ebcee26b8ada14dc7160ca13027a2cf8e325db34ea",
-    "bytes": 7995
+    "bytes": 7995,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "data/dataset_v2/normalized/train.npz": {
     "group": "research",
     "sha256": "1dc5bbda44d08a1971a1c8630f31576378b9746abf52f850d716aa50b327f270",
-    "bytes": 292117
+    "bytes": 292117,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "data/dataset_v2/normalized/val.npz": {
     "group": "research",
     "sha256": "c6d17d4279c8745cbad2403902843f03736ca0377c96eea27158de3a2fce3d62",
-    "bytes": 62023
+    "bytes": 62023,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/angles_only/seed_123/val_predictions.csv": {
     "group": "research",
     "sha256": "56ee4db77c712bd959ef54907c62d3089445feaeed0b9897e5092cbff603125c",
-    "bytes": 1686
+    "bytes": 1686,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/angles_only/seed_2026/val_predictions.csv": {
     "group": "research",
     "sha256": "355c54d8382f0709919e76bffce527c01aa47a0790c56ba4f511e3a0a80b049f",
-    "bytes": 1692
+    "bytes": 1692,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/angles_only/seed_42/val_predictions.csv": {
     "group": "research",
     "sha256": "7dc22d688bf10385b10b4267fe05bdc8d13ef044c4fd7fb7f4f3f77d92418c60",
-    "bytes": 1677
+    "bytes": 1677,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/angles_only/seed_7/val_predictions.csv": {
     "group": "research",
     "sha256": "44aadaae1a11a90fb00f236b01f97dccbe3789c0fe47f65a9ebe41fef09ffa5c",
-    "bytes": 1684
+    "bytes": 1684,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/angles_only/seed_99/val_predictions.csv": {
     "group": "research",
     "sha256": "d5789a9906f1bfe9159aeb19cb867b6f23823f4d761e4cc15bd6d89ef42d10c6",
-    "bytes": 1686
+    "bytes": 1686,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/baseline/seed_123/val_predictions.csv": {
     "group": "research",
     "sha256": "8fb41391775751bbfc9e2db779bd38af0c7b7674865a4240e4c7cefa4a48e841",
-    "bytes": 1682
+    "bytes": 1682,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/baseline/seed_2026/val_predictions.csv": {
     "group": "research",
     "sha256": "805c84a8ed4cb9fafd4876250767634e5ec5c97485bba7335d883e53992fbcdb",
-    "bytes": 1683
+    "bytes": 1683,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/baseline/seed_42/val_predictions.csv": {
     "group": "research",
     "sha256": "acf17e684a2a141210496694f37e516c1f05bb2f9d5e9a54f5ea50ddfc8cda57",
-    "bytes": 1678
+    "bytes": 1678,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/baseline/seed_7/val_predictions.csv": {
     "group": "research",
     "sha256": "3002653d6da3286d9c80f52f8ab2d098d8db3f659eb0ae4c63e78385c4b25ed4",
-    "bytes": 1669
+    "bytes": 1669,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/baseline/seed_99/val_predictions.csv": {
     "group": "research",
     "sha256": "2164b473c7f34d94bfd273135d9df1069db2c6f6cf0274b087ca2a5ea0a21228",
-    "bytes": 1692
+    "bytes": 1692,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/no_attention/seed_123/val_predictions.csv": {
     "group": "research",
     "sha256": "e52b392be5ea5abf2098c1cd12ecce904889fdc8de0eb6e0e8a168c63686355c",
-    "bytes": 1680
+    "bytes": 1680,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/no_attention/seed_2026/val_predictions.csv": {
     "group": "research",
     "sha256": "1439fc2f828d56a1daca6d34bccbca0a6552bec44da91ac1a831e2ffd5f2173b",
-    "bytes": 1661
+    "bytes": 1661,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/no_attention/seed_42/val_predictions.csv": {
     "group": "research",
     "sha256": "7e2947c7b134be0f44f382f7461acdb69940a5d878fd23b477997f4caa1642e7",
-    "bytes": 1678
+    "bytes": 1678,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/no_attention/seed_7/val_predictions.csv": {
     "group": "research",
     "sha256": "8366c53494e4d2d8721174a5a3d02a9bda1a8c52f56298fc72c7d0a9959f36ab",
-    "bytes": 1656
+    "bytes": 1656,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/no_attention/seed_99/val_predictions.csv": {
     "group": "research",
     "sha256": "4f5b55354222c45ae446c496f6e51c41996d71b50882bef77a28d13bea734ad5",
-    "bytes": 1687
+    "bytes": 1687,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/no_knee/seed_123/val_predictions.csv": {
     "group": "research",
     "sha256": "61c07118b570ea86ce28b06ecd74b775eecb0f428b5759ff56543d06c97694b9",
-    "bytes": 1680
+    "bytes": 1680,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/no_knee/seed_2026/val_predictions.csv": {
     "group": "research",
     "sha256": "e2845a6a973bc6b7835b54c638c6ac055dc50ede9b7005ef2151ceab7974f758",
-    "bytes": 1679
+    "bytes": 1679,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/no_knee/seed_42/val_predictions.csv": {
     "group": "research",
     "sha256": "755a2f2aaea746d7f1dd51d601ad99fcb910e832be0e274e1a0fb58623bd2484",
-    "bytes": 1654
+    "bytes": 1654,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/no_knee/seed_7/val_predictions.csv": {
     "group": "research",
     "sha256": "fced4927e9a570ff4409c5d0c6bc95a42f389e1e4b803230e41726f5f7aac197",
-    "bytes": 1670
+    "bytes": 1670,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/no_knee/seed_99/val_predictions.csv": {
     "group": "research",
     "sha256": "b02a73e700dc570a89264ef3c214a9b09c41f8849572c62e7eaf376489ce6869",
-    "bytes": 1688
+    "bytes": 1688,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/no_mask/seed_123/val_predictions.csv": {
     "group": "research",
     "sha256": "3e323a04043734bdff498f62bfb61f91ba4a6c9cacc2bd82440382c28911a186",
-    "bytes": 1683
+    "bytes": 1683,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/no_mask/seed_2026/val_predictions.csv": {
     "group": "research",
     "sha256": "b6a3a2a50d3234b173bd2983e2fe7412c54aea3c48d700988f1f506ffe824c42",
-    "bytes": 1675
+    "bytes": 1675,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/no_mask/seed_42/val_predictions.csv": {
     "group": "research",
     "sha256": "374bd5b8b492aa2a8231f02315d593f0a6a39dd263e83dd51e2bacf521af903b",
-    "bytes": 1681
+    "bytes": 1681,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/no_mask/seed_7/val_predictions.csv": {
     "group": "research",
     "sha256": "28c6e083e5c604fbde4b29e1fc295f3e621395f7216e6b09ccafd2cd51864f31",
-    "bytes": 1684
+    "bytes": 1684,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/no_mask/seed_99/val_predictions.csv": {
     "group": "research",
     "sha256": "781c67c6da18105cffbde32b37302e68780322ba4c5b8a3e12c701a036f4cfb2",
-    "bytes": 1676
+    "bytes": 1676,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/no_velocity/seed_123/val_predictions.csv": {
     "group": "research",
     "sha256": "bf0227aa39d5d5a1361c618104343669ce82b43b74226767451f38c1dd7f96ab",
-    "bytes": 1683
+    "bytes": 1683,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/no_velocity/seed_2026/val_predictions.csv": {
     "group": "research",
     "sha256": "f64f1cf4f57938b27d5a373f8891768e22dd283a70eccb7106aef80bec3cd973",
-    "bytes": 1679
+    "bytes": 1679,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/no_velocity/seed_42/val_predictions.csv": {
     "group": "research",
     "sha256": "55b7d5b4e91f5194946e000b029f2859c717b894321ab7680f8b8e5d9ceb296c",
-    "bytes": 1696
+    "bytes": 1696,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/no_velocity/seed_7/val_predictions.csv": {
     "group": "research",
     "sha256": "75e341a647e1c87aa09937e6a1aa7bf5d684beb2d0167d92913dc3423523e94d",
-    "bytes": 1691
+    "bytes": 1691,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/ablation/no_velocity/seed_99/val_predictions.csv": {
     "group": "research",
     "sha256": "738a54f7bbdd697c30696033cabbc7554db76f71bf24a8ba462e921e07a7b9d5",
-    "bytes": 1674
+    "bytes": 1674,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/lstm/seed_123/val_predictions.csv": {
     "group": "research",
     "sha256": "b95ed15849b9c786b21c74a1d90b12bbcc387e3a5435c19d0ae84547e249da8d",
-    "bytes": 1711
+    "bytes": 1711,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/lstm/seed_2026/val_predictions.csv": {
     "group": "research",
     "sha256": "03e3f8aa34e537d5bb3d5963e038d216c114eab02f971a64fdc7e8e3ef18e234",
-    "bytes": 1738
+    "bytes": 1738,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/lstm/seed_42/val_predictions.csv": {
     "group": "research",
     "sha256": "d8ce9c85e64a55c16921460817443187d26674f231d2e94699cf81ac313088fa",
-    "bytes": 1704
+    "bytes": 1704,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/lstm/seed_7/val_predictions.csv": {
     "group": "research",
     "sha256": "598467885fcef432230e2b0d3e72252bcfc069a0ad3f07729ac418b0a2eaf3ca",
-    "bytes": 1697
+    "bytes": 1697,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/lstm/seed_99/val_predictions.csv": {
     "group": "research",
     "sha256": "1bab5c1c3c7d5d442bb1abb2692fb9be0444de06bbec2a8690f49fabf7bd7265",
-    "bytes": 1739
+    "bytes": 1739,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/lstm_v2/seed_123/val_predictions.csv": {
     "group": "research",
     "sha256": "c149dcdad25a6e89bde5db06040f8bfb9ee0c65746c5ab4a68294c501eb59644",
-    "bytes": 1713
+    "bytes": 1713,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/lstm_v2/seed_2026/val_predictions.csv": {
     "group": "research",
     "sha256": "59362e27e8ef67b91d2bc26d48e93a0f28522069e711efa6f7319893b5ba0342",
-    "bytes": 1655
+    "bytes": 1655,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/lstm_v2/seed_42/val_predictions.csv": {
     "group": "research",
     "sha256": "ceeba7c9c198d112b9a128d15e52a0778773d4b61584e6de4636947200ee6698",
-    "bytes": 1679
+    "bytes": 1679,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/lstm_v2/seed_7/val_predictions.csv": {
     "group": "research",
     "sha256": "fdc3834a3db708bc834c20f8a051678c1e4f8fd0f39f1f4731852936dfbfade7",
-    "bytes": 1666
+    "bytes": 1666,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/lstm_v2/seed_99/val_predictions.csv": {
     "group": "research",
     "sha256": "8a22e999582529ca8066dda8cfa5823135a4915469229a6c9c13ad124d184d2a",
-    "bytes": 1673
+    "bytes": 1673,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/lstm_v3/seed_123/val_predictions.csv": {
     "group": "research",
     "sha256": "b6acd9d75df42639e9618a6121d133e7bb8b5bd58fa7c4ae0dad755d027e5d62",
-    "bytes": 1684
+    "bytes": 1684,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/lstm_v3/seed_2026/val_predictions.csv": {
     "group": "research",
     "sha256": "7ad05e2216d99ae1587d895c58916ff32aad4732e6bd344fb3d2b373ee961b49",
-    "bytes": 1649
+    "bytes": 1649,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/lstm_v3/seed_42/val_predictions.csv": {
     "group": "research",
     "sha256": "92605c4888e9ae7f30471566a849b3e0e24078e20239999c67924cebf5c7f11c",
-    "bytes": 1660
+    "bytes": 1660,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/lstm_v3/seed_7/val_predictions.csv": {
     "group": "research",
     "sha256": "79e15bde19dc85d6cbcae64fb36c6599288d5974f3e5db6303fd689b7c6ffca7",
-    "bytes": 1669
+    "bytes": 1669,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/lstm_v3/seed_99/val_predictions.csv": {
     "group": "research",
     "sha256": "1115b7a06e5c23b81a42cbaa1413c82d772381f97f31cbe23f59dab0d5500bf5",
-    "bytes": 1663
+    "bytes": 1663,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/mlp/seed_123/val_predictions.csv": {
     "group": "research",
     "sha256": "8a109177f73be202a100e84602a499c700bfc1360156e5b2b08f364713a2e65f",
-    "bytes": 1686
+    "bytes": 1686,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/mlp/seed_2026/val_predictions.csv": {
     "group": "research",
     "sha256": "2ccdd7722e283182a79bd56de8137bb266e2c37b5e3347ca00b2d3e1507db73d",
-    "bytes": 1676
+    "bytes": 1676,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/mlp/seed_42/val_predictions.csv": {
     "group": "research",
     "sha256": "d3c329c7cb56420dc289c7f7f27eaf4cd04abecc4d47be20325158a920ebb5f2",
-    "bytes": 1671
+    "bytes": 1671,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/mlp/seed_7/val_predictions.csv": {
     "group": "research",
     "sha256": "64051f2c0d32379a2982734a79cda5f4882bdca7171a4dcc87b8676a8108c1bf",
-    "bytes": 1675
+    "bytes": 1675,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/mlp/seed_99/val_predictions.csv": {
     "group": "research",
     "sha256": "da09f874479117737f1906cf73dd8573bf58cfd9740e7cd3208a60429fe4f74c",
-    "bytes": 1683
+    "bytes": 1683,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/mlp_v2/seed_123/val_predictions.csv": {
     "group": "research",
     "sha256": "3a900a058c1bbffbc1ed6611067bb43707c0e14b96fc44033b2b160922c9d226",
-    "bytes": 1647
+    "bytes": 1647,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/mlp_v2/seed_2026/val_predictions.csv": {
     "group": "research",
     "sha256": "3bdbc1b833b407a84dd2f5e364673ceaa89c4b97990fc68c8c44c9d6b31130d8",
-    "bytes": 1660
+    "bytes": 1660,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/mlp_v2/seed_42/val_predictions.csv": {
     "group": "research",
     "sha256": "c793d32a48fa9519644c9fe4e8e1924879cf456b49b267bd798612a6b2ccd37c",
-    "bytes": 1671
+    "bytes": 1671,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/mlp_v2/seed_7/val_predictions.csv": {
     "group": "research",
     "sha256": "958d1f2964a2aa9e30815cb28609256e3e6472ed3db51136c481ecadf40fb260",
-    "bytes": 1663
+    "bytes": 1663,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/mlp_v2/seed_99/val_predictions.csv": {
     "group": "research",
     "sha256": "ec964b08144205343e25f1a1a3889f7863843e64bf71aff09a41c41119805d0c",
-    "bytes": 1663
+    "bytes": 1663,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/mlp_v3/seed_123/val_predictions.csv": {
     "group": "research",
     "sha256": "9128459baba661696dfab88201fc2f6e679200545b4556dfba2dd5f5e8fbf024",
-    "bytes": 1644
+    "bytes": 1644,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/mlp_v3/seed_2026/val_predictions.csv": {
     "group": "research",
     "sha256": "73f883d4a24b38954f61622b7096b77e152d93d50d2706cb1030434ee4f72ad6",
-    "bytes": 1667
+    "bytes": 1667,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/mlp_v3/seed_42/val_predictions.csv": {
     "group": "research",
     "sha256": "db17e3bba9a3ebed8506268210da48fcdb08578634d7dfa1c8df71369b3a2c18",
-    "bytes": 1667
+    "bytes": 1667,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/mlp_v3/seed_7/val_predictions.csv": {
     "group": "research",
     "sha256": "fc5a5e909e76876d4bc1460e2dce1befa611c4458c013667b5f5d6a16e81fc77",
-    "bytes": 1658
+    "bytes": 1658,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
   },
   "results/dataset_v2/multi_seed/mlp_v3/seed_99/val_predictions.csv": {
     "group": "research",
     "sha256": "96413d919f294eb5698c5f54da1376f5ece01e51db57b7da69505bf33c4b8f7d",
-    "bytes": 1663
+    "bytes": 1663,
+    "source": "ErgoLift Dataset V2",
+    "policy": "restricted",
+    "access": "local"
+  },
+  "config/action_v3_optimized.json": {
+    "group": "app",
+    "sha256": "66aae040eae6b21bfee9dfb046ea18de8abc3d9b80a7a5b1bd64dad24ab12366",
+    "bytes": 368,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/config/action_v3_optimized.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "benchmark_data/classification_reports.json": {
+    "group": "benchmark",
+    "sha256": "6434ccf1b5a685c132127526eb0ea3329485a7c11446ac42963b8f86a846ceb3",
+    "bytes": 65250,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/benchmark_data/classification_reports.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "benchmark_data/primary_model.json": {
+    "group": "benchmark",
+    "sha256": "5f3117194243b6513f99520312715f7caa4dfc5757528e866fa32aeba6bc857e",
+    "bytes": 474,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/benchmark_data/primary_model.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "benchmark_data/test_runs.csv": {
+    "group": "benchmark",
+    "sha256": "899c61abc77538fa120677e40e003dd41df993e70bea62146fd7e7b51ec179c7",
+    "bytes": 15703,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/benchmark_data/test_runs.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "benchmark_data/test_summary.csv": {
+    "group": "benchmark",
+    "sha256": "9616dd25730af6bcbb903ece50b44d6245bf1f7f64db959d7bca83b147f28186",
+    "bytes": 2280,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/benchmark_data/test_summary.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "benchmark_data/validation_runs.csv": {
+    "group": "benchmark",
+    "sha256": "6244cee585c9cff8d0efd415091d5b98017642cb1363ca9a931d14f47a0a60f5",
+    "bytes": 7855,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/benchmark_data/validation_runs.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "benchmark_data/validation_summary.csv": {
+    "group": "benchmark",
+    "sha256": "d8bd61c16c89b2ca5c0a938d7ef4a7c4bad341f3103a517b8f416d6bc8584c92",
+    "bytes": 2298,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/benchmark_data/validation_summary.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/ablation/angles_only/seed_42/history.csv": {
+    "group": "research",
+    "sha256": "79ce7c177a9e3614d2a50db6894c7f9a86a6a1d22e1e25369dbdbbf883b948a5",
+    "bytes": 10949,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/ablation/angles_only/seed_42/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/ablation/angles_only/seed_42/summary.json": {
+    "group": "research",
+    "sha256": "6861ab0c0612bbbbe412d556aaf5631ae60d6439169a0fb81e5a3af1204657f9",
+    "bytes": 852,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/ablation/angles_only/seed_42/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/ablation/angles_only/seed_42/val_metrics.json": {
+    "group": "research",
+    "sha256": "1601d612a33c96210906d2cb230a2b8ac481cc7109cbe9ff3a87c14fe03f1f4f",
+    "bytes": 1147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/ablation/angles_only/seed_42/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/ablation/baseline/seed_42/history.csv": {
+    "group": "research",
+    "sha256": "50af3d68870ba84e092f234d8fe6f02be57916d8517a8307a63a6771d1d2b26e",
+    "bytes": 7897,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/ablation/baseline/seed_42/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/ablation/baseline/seed_42/summary.json": {
+    "group": "research",
+    "sha256": "b6ce039d501609ffc5424dc1892851c1b418345e2674d45c8e6332c3863bc30e",
+    "bytes": 1543,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/ablation/baseline/seed_42/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/ablation/baseline/seed_42/val_metrics.json": {
+    "group": "research",
+    "sha256": "fdea1bc2ead6232bfe7ec4d4da2326c64ef9de040e6694cbb7f19ab1b2c9ca00",
+    "bytes": 1190,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/ablation/baseline/seed_42/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/ablation/comparison.csv": {
+    "group": "research",
+    "sha256": "4048099c70ea987be14d6e4a9141083fc6e0e63c38dd71d5d96bbecfb389bb34",
+    "bytes": 1030,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/ablation/comparison.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/ablation/no_attention/seed_42/history.csv": {
+    "group": "research",
+    "sha256": "1c3f2ae21f072e509a1da3d2500281e1cc4c05cfd378fd8ca465f6cb6b5c7cbf",
+    "bytes": 9202,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/ablation/no_attention/seed_42/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/ablation/no_attention/seed_42/summary.json": {
+    "group": "research",
+    "sha256": "eb04217a78708402bfac5d59043c74e0beb9ecaef156054fbd6d8c53cb201f3c",
+    "bytes": 1539,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/ablation/no_attention/seed_42/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/ablation/no_attention/seed_42/val_metrics.json": {
+    "group": "research",
+    "sha256": "34963022a4b213dc86a67ec5122d0f1cbd5270bc64f3ab1d49788c99817a112f",
+    "bytes": 1190,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/ablation/no_attention/seed_42/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/ablation/no_knee/seed_42/history.csv": {
+    "group": "research",
+    "sha256": "bfed79182a3b5f03ee5fdb808f62f73d641b138caaaa8efefef1d9cec81564c5",
+    "bytes": 4619,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/ablation/no_knee/seed_42/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/ablation/no_knee/seed_42/summary.json": {
+    "group": "research",
+    "sha256": "8bc1c0ba2ba410d49e77a6fbd05b39557fc82a148bee0a7712d02b10ef3c7b67",
+    "bytes": 1378,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/ablation/no_knee/seed_42/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/ablation/no_knee/seed_42/val_metrics.json": {
+    "group": "research",
+    "sha256": "608b1407ca60f508dadd318c6e221cd435510c93ce8021a84dc6e1d03f1b7ccf",
+    "bytes": 1190,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/ablation/no_knee/seed_42/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/ablation/no_mask/seed_42/history.csv": {
+    "group": "research",
+    "sha256": "96845e626f6a31c0fa97f1df740713febf0116ae234621bbdef88a39a8d05101",
+    "bytes": 9203,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/ablation/no_mask/seed_42/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/ablation/no_mask/seed_42/summary.json": {
+    "group": "research",
+    "sha256": "140d626aea01968f286d7d5abfff900e7be886f70fc9b38db784b0fe3fe25c77",
+    "bytes": 1001,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/ablation/no_mask/seed_42/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/ablation/no_mask/seed_42/val_metrics.json": {
+    "group": "research",
+    "sha256": "3e1882f8a732bef8f275c499a80b50368f7c8068296f775830cb378c327a9f2e",
+    "bytes": 1147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/ablation/no_mask/seed_42/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/ablation/no_velocity/seed_42/history.csv": {
+    "group": "research",
+    "sha256": "ebc1149667ffe69bab2aa2501bb38dd76ccdbfa7549cb436cd3d8b934e0056a4",
+    "bytes": 9206,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/ablation/no_velocity/seed_42/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/ablation/no_velocity/seed_42/summary.json": {
+    "group": "research",
+    "sha256": "9ad08b4ee3078f160b93f92d0fcfa0be5077df75c3cdc39e47efc3e51f92cdaf",
+    "bytes": 1117,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/ablation/no_velocity/seed_42/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/ablation/no_velocity/seed_42/val_metrics.json": {
+    "group": "research",
+    "sha256": "445849f48808865856f5a710792a42aaaaeec87ae163b3e45965625a7cd8e9a9",
+    "bytes": 1147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/ablation/no_velocity/seed_42/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/comparison.csv": {
+    "group": "research",
+    "sha256": "acee58de85322cebf13e123d25febd3437439b09106f522e51057a65b2fc4c36",
+    "bytes": 1722,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/comparison.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/gru/history.csv": {
+    "group": "research",
+    "sha256": "1c3f2ae21f072e509a1da3d2500281e1cc4c05cfd378fd8ca465f6cb6b5c7cbf",
+    "bytes": 9202,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/gru/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/gru/summary.json": {
+    "group": "research",
+    "sha256": "095dec1ff0060c40044bcacb7dbb4515084e20619195ca4743826dade445a1d9",
+    "bytes": 431,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/gru/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/gru/val_metrics.json": {
+    "group": "research",
+    "sha256": "34963022a4b213dc86a67ec5122d0f1cbd5270bc64f3ab1d49788c99817a112f",
+    "bytes": 1190,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/gru/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/gru_attention/history.csv": {
+    "group": "research",
+    "sha256": "50af3d68870ba84e092f234d8fe6f02be57916d8517a8307a63a6771d1d2b26e",
+    "bytes": 7897,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/gru_attention/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/gru_attention/summary.json": {
+    "group": "research",
+    "sha256": "26457342748fb8291c0220b4f3ec905a5deecb0baeef440a02d882f6f2bf71dc",
+    "bytes": 441,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/gru_attention/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/gru_attention/val_metrics.json": {
+    "group": "research",
+    "sha256": "fdea1bc2ead6232bfe7ec4d4da2326c64ef9de040e6694cbb7f19ab1b2c9ca00",
+    "bytes": 1190,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/gru_attention/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/lstm/history.csv": {
+    "group": "research",
+    "sha256": "3ac87baee248bd79737614965c8e635a70bebdcb0126cc4f6bf417cc7e6dcdc8",
+    "bytes": 14878,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/lstm/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/lstm/summary.json": {
+    "group": "research",
+    "sha256": "b87633dd6e547cb801470e9628af2478ef31024eceec04c7855fda88f7e81540",
+    "bytes": 430,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/lstm/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/lstm/val_metrics.json": {
+    "group": "research",
+    "sha256": "2ae0fd0c74d919ec01bba20402d0241ccc67403326d380f60844d7650c9283a9",
+    "bytes": 1203,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/lstm/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/lstm_v2/history.csv": {
+    "group": "research",
+    "sha256": "8b3b6144d4d70649dd7839e21ccddc78f2c7399e9b36c93a60b3f7c231d28b00",
+    "bytes": 7696,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/lstm_v2/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/lstm_v2/summary.json": {
+    "group": "research",
+    "sha256": "fc0c07186cfe3ee56a0c05db98aff1a2d8411e1af0eb4dd508089fedac48a98a",
+    "bytes": 433,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/lstm_v2/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/lstm_v2/val_metrics.json": {
+    "group": "research",
+    "sha256": "c5347080ad849edfd2b39baef730da81a2b85e2351f53d6e790f87f940e985ff",
+    "bytes": 1190,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/lstm_v2/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/lstm_v3/history.csv": {
+    "group": "research",
+    "sha256": "1aa8113df009e9710c20dc72ada7a0611e60140dd45ceb7729b0e6016c5e5c80",
+    "bytes": 5950,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/lstm_v3/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/lstm_v3/summary.json": {
+    "group": "research",
+    "sha256": "7a07ddc88494c8e79f4e1e6f3f40ee8f883050200edc7b14e3007961910aee7a",
+    "bytes": 434,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/lstm_v3/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/lstm_v3/val_metrics.json": {
+    "group": "research",
+    "sha256": "5a7d2cff6180df87d0e996292497c0df9dfa3c44e5f2691c792fab90ca1f2d02",
+    "bytes": 1147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/lstm_v3/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/mlp/history.csv": {
+    "group": "research",
+    "sha256": "1655354c0d98193bb962afd486893f26f5407ffa0a369caea688844be9a82393",
+    "bytes": 4992,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/mlp/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/mlp/summary.json": {
+    "group": "research",
+    "sha256": "666a3dbfec0f2be5e14aba09e9299c980c66dc6493a2c9336eed186aecc8acef",
+    "bytes": 432,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/mlp/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/mlp/val_metrics.json": {
+    "group": "research",
+    "sha256": "1cfccb938499b63da82872f981307015a10ec97b2e8bc50e1a78ad8a09360d05",
+    "bytes": 1165,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/mlp/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/mlp_v2/history.csv": {
+    "group": "research",
+    "sha256": "0e71c85348916fa712abb3e2edc95db6acba5ca760167456e28c5a9f5c3f0290",
+    "bytes": 6023,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/mlp_v2/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/mlp_v2/summary.json": {
+    "group": "research",
+    "sha256": "fbf878d694f186a8a79a61c171d1a92ba1522d59813633234de8cf2493d54d33",
+    "bytes": 433,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/mlp_v2/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/mlp_v2/val_metrics.json": {
+    "group": "research",
+    "sha256": "30a29598d539431d3d518c0a5aea4503284b67144fadbca7c5051a32c0fb4301",
+    "bytes": 1164,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/mlp_v2/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/mlp_v3/history.csv": {
+    "group": "research",
+    "sha256": "ac3f0cf2aeb84cccb7d1ba422da60ff8eed25703f42141db3069d0ed1caee3cb",
+    "bytes": 9804,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/mlp_v3/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/mlp_v3/summary.json": {
+    "group": "research",
+    "sha256": "8ad9d54816a8d68c761b0a289ae9bdc82289e2b2844e6328438f130a2d44f019",
+    "bytes": 435,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/mlp_v3/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/mlp_v3/val_metrics.json": {
+    "group": "research",
+    "sha256": "90699299fcca946241a5eea2a1165d20133b1f6bcd341ebeb6c15b9a7fe11cd5",
+    "bytes": 1122,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/mlp_v3/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/angles_only/seed_123/history.csv": {
+    "group": "research",
+    "sha256": "f7e6693f41789719ddacaacbc1d212021332797e4784ee67140484d013a57556",
+    "bytes": 10978,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/angles_only/seed_123/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/angles_only/seed_123/summary.json": {
+    "group": "research",
+    "sha256": "eba71566035d1c30a437fa156d68899d0fefa19c664f9bbaf42b8b0ee4387d72",
+    "bytes": 854,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/angles_only/seed_123/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/angles_only/seed_123/val_metrics.json": {
+    "group": "research",
+    "sha256": "c6ed2c9d43cbebeb42c7aa283c4e08b82f7c0feeccb7133fd95cb113d8631555",
+    "bytes": 1148,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/angles_only/seed_123/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/angles_only/seed_2026/history.csv": {
+    "group": "research",
+    "sha256": "098d47ef65e6b6ef5affd4ebba1d170c21d698a86cf05071bc2212b858e9b8f2",
+    "bytes": 10914,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/angles_only/seed_2026/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/angles_only/seed_2026/summary.json": {
+    "group": "research",
+    "sha256": "e7524e6ec7bd146861bf9f0946f33af1fd7a8a52740ea9504fd6571831b4a9fe",
+    "bytes": 854,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/angles_only/seed_2026/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/angles_only/seed_2026/val_metrics.json": {
+    "group": "research",
+    "sha256": "cc70478889f2ed97a44da862db0391e080aa2f9a36b953cc790bbeabc8dc5b17",
+    "bytes": 1148,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/angles_only/seed_2026/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/angles_only/seed_42/history.csv": {
+    "group": "research",
+    "sha256": "79ce7c177a9e3614d2a50db6894c7f9a86a6a1d22e1e25369dbdbbf883b948a5",
+    "bytes": 10949,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/angles_only/seed_42/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/angles_only/seed_42/summary.json": {
+    "group": "research",
+    "sha256": "8a372382f349b8895dddda0279fc64e41da260a7fc898b7c4d43a02a6930dd1e",
+    "bytes": 852,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/angles_only/seed_42/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/angles_only/seed_42/val_metrics.json": {
+    "group": "research",
+    "sha256": "1601d612a33c96210906d2cb230a2b8ac481cc7109cbe9ff3a87c14fe03f1f4f",
+    "bytes": 1147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/angles_only/seed_42/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/angles_only/seed_7/history.csv": {
+    "group": "research",
+    "sha256": "a731a6b49f907a9ad6784edba7cafd97223c16b3737aa5d45c9cd1b733b7be60",
+    "bytes": 10944,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/angles_only/seed_7/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/angles_only/seed_7/summary.json": {
+    "group": "research",
+    "sha256": "a6c25770185b5feba6461f6ed28375bf274bab055c53347c76dcc90e4f3d5ebb",
+    "bytes": 850,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/angles_only/seed_7/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/angles_only/seed_7/val_metrics.json": {
+    "group": "research",
+    "sha256": "5491cc6acf970a00ec76e543d562578d9d1af99343164abefe2cee59ea6c6c48",
+    "bytes": 1148,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/angles_only/seed_7/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/angles_only/seed_99/history.csv": {
+    "group": "research",
+    "sha256": "5b34018b6e71731519e0586b6164aa593b8912e9399e726c86cb7cdc0728f695",
+    "bytes": 10517,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/angles_only/seed_99/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/angles_only/seed_99/summary.json": {
+    "group": "research",
+    "sha256": "ef35e8f2ba7339098505065e330ad33af22a020d6a3d813edd83a692ba417774",
+    "bytes": 852,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/angles_only/seed_99/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/angles_only/seed_99/val_metrics.json": {
+    "group": "research",
+    "sha256": "c4862fb0c958e83732263161df7cfd1d13d93dd9e40c8c993af6ab767220f107",
+    "bytes": 1148,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/angles_only/seed_99/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/baseline/seed_123/history.csv": {
+    "group": "research",
+    "sha256": "80fc6bd8186b0ac60ce6ef43fd440fc612222a5a41a32ca1f54412dcb3ed67f9",
+    "bytes": 6821,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/baseline/seed_123/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/baseline/seed_123/summary.json": {
+    "group": "research",
+    "sha256": "2513b92681379a1a5389e3375ff1bfc458f907049ab4180ba8d5a3f2c4e40d44",
+    "bytes": 1546,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/baseline/seed_123/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/baseline/seed_123/val_metrics.json": {
+    "group": "research",
+    "sha256": "e98d4f758ea6f7db3ebfea6fefec2d7d6995aab20a1c2777045532b26816f230",
+    "bytes": 1147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/baseline/seed_123/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/baseline/seed_2026/history.csv": {
+    "group": "research",
+    "sha256": "6b57c7060ae9325ae93612aba69b32b0829b3576e49b9211d5ad7572ba5c59a7",
+    "bytes": 7260,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/baseline/seed_2026/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/baseline/seed_2026/summary.json": {
+    "group": "research",
+    "sha256": "b5d117ab014b113c65c4ce7e09197f5e562a2d03189b763843ecdf903d590b08",
+    "bytes": 1545,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/baseline/seed_2026/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/baseline/seed_2026/val_metrics.json": {
+    "group": "research",
+    "sha256": "cfa435d532551924ae51096397354e9c83aee6115d7c70532db9c4c89bbf3f7b",
+    "bytes": 1191,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/baseline/seed_2026/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/baseline/seed_42/history.csv": {
+    "group": "research",
+    "sha256": "50af3d68870ba84e092f234d8fe6f02be57916d8517a8307a63a6771d1d2b26e",
+    "bytes": 7897,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/baseline/seed_42/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/baseline/seed_42/summary.json": {
+    "group": "research",
+    "sha256": "5ad8b6317cd5dc9c6210245e4a53e74f95dea99863e26f1705dec870e6a8db4d",
+    "bytes": 1544,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/baseline/seed_42/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/baseline/seed_42/val_metrics.json": {
+    "group": "research",
+    "sha256": "fdea1bc2ead6232bfe7ec4d4da2326c64ef9de040e6694cbb7f19ab1b2c9ca00",
+    "bytes": 1190,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/baseline/seed_42/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/baseline/seed_7/history.csv": {
+    "group": "research",
+    "sha256": "782f0f30118c054cb7e37b4b14b888a2343a32e26acde18397edd98e252657ca",
+    "bytes": 6161,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/baseline/seed_7/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/baseline/seed_7/summary.json": {
+    "group": "research",
+    "sha256": "225ecb3b5e8be1231eb35f2490b46bc6a7f558c8355587c472eb9ab0af60b038",
+    "bytes": 1543,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/baseline/seed_7/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/baseline/seed_7/val_metrics.json": {
+    "group": "research",
+    "sha256": "26b6868c46d0250e970d028981e8b0be1e2627db4daf9742b305cc51052c9566",
+    "bytes": 1147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/baseline/seed_7/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/baseline/seed_99/history.csv": {
+    "group": "research",
+    "sha256": "27c2ad40914709112d947013c8c29fe24097814f46d2f197b8059cb705fa0754",
+    "bytes": 8790,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/baseline/seed_99/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/baseline/seed_99/summary.json": {
+    "group": "research",
+    "sha256": "c02d898183667d4971d21f2f5f198049e19e3ad9427f6501178fafdfc6e5b253",
+    "bytes": 1543,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/baseline/seed_99/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/baseline/seed_99/val_metrics.json": {
+    "group": "research",
+    "sha256": "746fe2b8a95f645178778906089426da357723b05e5a875f7a6d2ee7d19ccf5e",
+    "bytes": 1191,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/baseline/seed_99/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/comparison.csv": {
+    "group": "research",
+    "sha256": "7eecf9836f7034c92abf853320d33728ff5b5e08bf6aa7060fb4aa40f7fd0a66",
+    "bytes": 4465,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/comparison.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_attention/seed_123/history.csv": {
+    "group": "research",
+    "sha256": "477f8da388c08d052a010d5896b0205ca4bc3561c7c6a45331cdf93a49addf03",
+    "bytes": 10725,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_attention/seed_123/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_attention/seed_123/summary.json": {
+    "group": "research",
+    "sha256": "8e70c809680b6826ba4f05fb625fd7d453caad75b7b48b0d2bcf88ef6bd07454",
+    "bytes": 1540,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_attention/seed_123/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_attention/seed_123/val_metrics.json": {
+    "group": "research",
+    "sha256": "5b35ff072b3e4320628f1afc714261a5aa62fbecb6337bb027b4071cdc3c5e68",
+    "bytes": 1144,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_attention/seed_123/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_attention/seed_2026/history.csv": {
+    "group": "research",
+    "sha256": "b230060fdb7111a41a3e0130b3f80d057bc18f0da0c01dd875061be224cc4ab1",
+    "bytes": 6133,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_attention/seed_2026/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_attention/seed_2026/summary.json": {
+    "group": "research",
+    "sha256": "18ea94ed9333a31d75f72d6d94b7f73e4fabce1faf4b2c59ae1763c0b8fd639c",
+    "bytes": 1540,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_attention/seed_2026/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_attention/seed_2026/val_metrics.json": {
+    "group": "research",
+    "sha256": "bd16369e12debbcc2504c7d0297326fd2660643265f9d009b620407f3504e640",
+    "bytes": 1190,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_attention/seed_2026/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_attention/seed_42/history.csv": {
+    "group": "research",
+    "sha256": "1c3f2ae21f072e509a1da3d2500281e1cc4c05cfd378fd8ca465f6cb6b5c7cbf",
+    "bytes": 9202,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_attention/seed_42/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_attention/seed_42/summary.json": {
+    "group": "research",
+    "sha256": "f0ad8480eccf9b077797e6bc1ffcc28de794d4d73df02e2b70c4b724fba648e2",
+    "bytes": 1539,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_attention/seed_42/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_attention/seed_42/val_metrics.json": {
+    "group": "research",
+    "sha256": "34963022a4b213dc86a67ec5122d0f1cbd5270bc64f3ab1d49788c99817a112f",
+    "bytes": 1190,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_attention/seed_42/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_attention/seed_7/history.csv": {
+    "group": "research",
+    "sha256": "d548f1f8b79657dea06c161faf225052ae468c8cf5827be2e7e19002f9811183",
+    "bytes": 4190,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_attention/seed_7/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_attention/seed_7/summary.json": {
+    "group": "research",
+    "sha256": "988b68709f8fa436a52002d90a392adbc43527a743fc42a1ac212279d5df1787",
+    "bytes": 1537,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_attention/seed_7/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_attention/seed_7/val_metrics.json": {
+    "group": "research",
+    "sha256": "d214a77251a488d8383303f50aa28294d1f31e05d1a0ee912652c45717682303",
+    "bytes": 1147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_attention/seed_7/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_attention/seed_99/history.csv": {
+    "group": "research",
+    "sha256": "892baa001909a0e20d88c16b12cf00a21270fb81835d1eac1998fed4de8c6727",
+    "bytes": 10075,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_attention/seed_99/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_attention/seed_99/summary.json": {
+    "group": "research",
+    "sha256": "a2f7408fe70425d82159cf69a9df7b954fbffd5bca50a84b250882b538cfd63d",
+    "bytes": 1539,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_attention/seed_99/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_attention/seed_99/val_metrics.json": {
+    "group": "research",
+    "sha256": "4fe92c512e1647d3dc3a89e14f62002c8cafdd3742a7a2c5801c5a54a4ed98a0",
+    "bytes": 1148,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_attention/seed_99/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_knee/seed_123/history.csv": {
+    "group": "research",
+    "sha256": "ce467e6db0dfff22f3175491131d03177fbbb84e6c967698ec072f18bbc99bb1",
+    "bytes": 6822,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_knee/seed_123/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_knee/seed_123/summary.json": {
+    "group": "research",
+    "sha256": "35b36c60f91ec638be35a699b7f71b8b0c4262b51b111ddf1d7c5509dec81425",
+    "bytes": 1380,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_knee/seed_123/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_knee/seed_123/val_metrics.json": {
+    "group": "research",
+    "sha256": "ec2e8293c42c352fd2eb41778c4354ce0037a80b0d9b9728394a31325cb8322a",
+    "bytes": 1163,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_knee/seed_123/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_knee/seed_2026/history.csv": {
+    "group": "research",
+    "sha256": "84c413d87139faaf33578c307608f71dad917bc5b0378c0cb7bf48f52d86b0c1",
+    "bytes": 7918,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_knee/seed_2026/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_knee/seed_2026/summary.json": {
+    "group": "research",
+    "sha256": "436970345845ce6e25c0cd43a498e378e6c62d26145cc7d977ea21825681b32b",
+    "bytes": 1381,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_knee/seed_2026/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_knee/seed_2026/val_metrics.json": {
+    "group": "research",
+    "sha256": "a9f3d3bea203a987b4e42af0238555bc5a4a0ee28d1b07ce72dd4a21326c29a7",
+    "bytes": 1191,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_knee/seed_2026/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_knee/seed_42/history.csv": {
+    "group": "research",
+    "sha256": "bfed79182a3b5f03ee5fdb808f62f73d641b138caaaa8efefef1d9cec81564c5",
+    "bytes": 4619,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_knee/seed_42/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_knee/seed_42/summary.json": {
+    "group": "research",
+    "sha256": "de6db3f903921baab74b1f5462e5315696b502b220acceecb1cc3c8048e55615",
+    "bytes": 1379,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_knee/seed_42/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_knee/seed_42/val_metrics.json": {
+    "group": "research",
+    "sha256": "608b1407ca60f508dadd318c6e221cd435510c93ce8021a84dc6e1d03f1b7ccf",
+    "bytes": 1190,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_knee/seed_42/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_knee/seed_7/history.csv": {
+    "group": "research",
+    "sha256": "9c50cba0f2023b6285eaa44bf9312d27afe8647aa8392aa35b6798b3a7b5ac2d",
+    "bytes": 5936,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_knee/seed_7/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_knee/seed_7/summary.json": {
+    "group": "research",
+    "sha256": "4fc3c8fcda35a01d24c5bba81297ba2ef1054391e976d69a2a5277bb896938e9",
+    "bytes": 1378,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_knee/seed_7/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_knee/seed_7/val_metrics.json": {
+    "group": "research",
+    "sha256": "ef3aef34b30fcf43a0d6a6ed3805c30e3287f1c39031ad3bfd22b57f15a6d9a0",
+    "bytes": 1190,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_knee/seed_7/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_knee/seed_99/history.csv": {
+    "group": "research",
+    "sha256": "b0889f3eadf23e659514e74ee636dbdef97dd1cdf2dbcfe3b612c26114759e94",
+    "bytes": 7892,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_knee/seed_99/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_knee/seed_99/summary.json": {
+    "group": "research",
+    "sha256": "f8650d6a9b7570eb39dc4c4d5653bfc9294aaee83a8d298108c06582c93f2f99",
+    "bytes": 1380,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_knee/seed_99/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_knee/seed_99/val_metrics.json": {
+    "group": "research",
+    "sha256": "701c7e277e98a9083157b9677ee8bbaf486184ccceca4dc82fcfadddb0312747",
+    "bytes": 1148,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_knee/seed_99/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_mask/seed_123/history.csv": {
+    "group": "research",
+    "sha256": "95f2fe2488aaff6eeed7952ddd17f38ee2e8fe9fafb6da857ab78e85ab8c14ac",
+    "bytes": 6835,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_mask/seed_123/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_mask/seed_123/summary.json": {
+    "group": "research",
+    "sha256": "d6749d4dfc55c52f04efe3371afdb814eb7126b9d97d07fc3025c045ce4b8084",
+    "bytes": 1003,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_mask/seed_123/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_mask/seed_123/val_metrics.json": {
+    "group": "research",
+    "sha256": "c90d5ddbf39c267bfbaed90910c8efdcdaa02d9e794d65113cc60ee0dbbe67cc",
+    "bytes": 1148,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_mask/seed_123/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_mask/seed_2026/history.csv": {
+    "group": "research",
+    "sha256": "7a31f0bd48a3d136f91befee6a309a99ad21ba7c994086f143ea097fe3d28b18",
+    "bytes": 6195,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_mask/seed_2026/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_mask/seed_2026/summary.json": {
+    "group": "research",
+    "sha256": "486131e08c21f9432575f7f300446de7bbe61df4a50f47433b910a96ddc66ae5",
+    "bytes": 1003,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_mask/seed_2026/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_mask/seed_2026/val_metrics.json": {
+    "group": "research",
+    "sha256": "854a9b411a1241004a5e4bdccfa8f759f55bdb6e3ef92256bd51635a4c390d48",
+    "bytes": 1147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_mask/seed_2026/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_mask/seed_42/history.csv": {
+    "group": "research",
+    "sha256": "96845e626f6a31c0fa97f1df740713febf0116ae234621bbdef88a39a8d05101",
+    "bytes": 9203,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_mask/seed_42/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_mask/seed_42/summary.json": {
+    "group": "research",
+    "sha256": "23553ac08bab8142a11d1dd54de8d242ab38d169bf304c63d95cd4b34afbeede",
+    "bytes": 1001,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_mask/seed_42/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_mask/seed_42/val_metrics.json": {
+    "group": "research",
+    "sha256": "3e1882f8a732bef8f275c499a80b50368f7c8068296f775830cb378c327a9f2e",
+    "bytes": 1147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_mask/seed_42/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_mask/seed_7/history.csv": {
+    "group": "research",
+    "sha256": "af0786f90f50f28ce27ed1fd78e257c805306f33d2fd52242791cb88e6f585cd",
+    "bytes": 7455,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_mask/seed_7/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_mask/seed_7/summary.json": {
+    "group": "research",
+    "sha256": "805b95921a28ce53a0e38ba84fbbd34af733a36077a0291ab18b04bf501f4d63",
+    "bytes": 1001,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_mask/seed_7/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_mask/seed_7/val_metrics.json": {
+    "group": "research",
+    "sha256": "0edc3512405814069888e7b0db1f20c34baa4b47a3679a9309f05dc7bf214a20",
+    "bytes": 1147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_mask/seed_7/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_mask/seed_99/history.csv": {
+    "group": "research",
+    "sha256": "325d0e95631b5a7158d7b0de0e9bae8a11b8a38950a1da156c1c5873d09055ba",
+    "bytes": 6577,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_mask/seed_99/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_mask/seed_99/summary.json": {
+    "group": "research",
+    "sha256": "dcb0a39af9a6ca21e1f41573147b31fa8a718babf93c48c77640d75aeeb02e87",
+    "bytes": 1001,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_mask/seed_99/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_mask/seed_99/val_metrics.json": {
+    "group": "research",
+    "sha256": "3b40f4ac35f306f609138001598d1543f882f12884d0aece9c9db402624c9c23",
+    "bytes": 1148,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_mask/seed_99/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_velocity/seed_123/history.csv": {
+    "group": "research",
+    "sha256": "1cfbca45defd693b5c8ce9e277d8f1754c2fcd92e15d4b9a60deca92c394566f",
+    "bytes": 10955,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_velocity/seed_123/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_velocity/seed_123/summary.json": {
+    "group": "research",
+    "sha256": "7ab0b9c1ef27f76719be691465df04e0e10f0be45e292f6916199fb5431df252",
+    "bytes": 1116,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_velocity/seed_123/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_velocity/seed_123/val_metrics.json": {
+    "group": "research",
+    "sha256": "36482cc103657d0afbcbd27ca70d23389b6cd645e9a9cab910b8972aacd81523",
+    "bytes": 1148,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_velocity/seed_123/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_velocity/seed_2026/history.csv": {
+    "group": "research",
+    "sha256": "60bbd0b3efac43ed70961be1c847090207ec211606c96e278959c09a7d1715d4",
+    "bytes": 8347,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_velocity/seed_2026/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_velocity/seed_2026/summary.json": {
+    "group": "research",
+    "sha256": "f8964a35f5abeb7483c1f8d18aa78970e1482a4055551a3890bb8f553913dfa5",
+    "bytes": 1119,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_velocity/seed_2026/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_velocity/seed_2026/val_metrics.json": {
+    "group": "research",
+    "sha256": "a2c13b753578654c75dad442000dab4c3b9a602bc2d6ce64549f37504cdbad2f",
+    "bytes": 1191,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_velocity/seed_2026/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_velocity/seed_42/history.csv": {
+    "group": "research",
+    "sha256": "ebc1149667ffe69bab2aa2501bb38dd76ccdbfa7549cb436cd3d8b934e0056a4",
+    "bytes": 9206,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_velocity/seed_42/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_velocity/seed_42/summary.json": {
+    "group": "research",
+    "sha256": "a014cdde140792b7dd7c042ce850bde8312d7204d1563c33ffd3951f1df88ed1",
+    "bytes": 1117,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_velocity/seed_42/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_velocity/seed_42/val_metrics.json": {
+    "group": "research",
+    "sha256": "445849f48808865856f5a710792a42aaaaeec87ae163b3e45965625a7cd8e9a9",
+    "bytes": 1147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_velocity/seed_42/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_velocity/seed_7/history.csv": {
+    "group": "research",
+    "sha256": "f1071292e4d1b736830856e7b2e9d15a75f31b264022128d8878c89c76e15fa0",
+    "bytes": 7443,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_velocity/seed_7/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_velocity/seed_7/summary.json": {
+    "group": "research",
+    "sha256": "4e998836006491853ee2211bebbc7feba6669884b1167fdbf451d6b3173596c1",
+    "bytes": 1116,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_velocity/seed_7/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_velocity/seed_7/val_metrics.json": {
+    "group": "research",
+    "sha256": "f1e971d67fa6ea23f1931d4078aa846958d4ab638382be8a0c3436118247730d",
+    "bytes": 1147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_velocity/seed_7/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_velocity/seed_99/history.csv": {
+    "group": "research",
+    "sha256": "0349f59602f162785a411876c5550810c6e2962b1a312d444a3dd9acf74f39b0",
+    "bytes": 7915,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_velocity/seed_99/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_velocity/seed_99/summary.json": {
+    "group": "research",
+    "sha256": "5b8e092fa3383d1f2cf6fc647f985e638438e552aa1641dd3f39357bcdd246d4",
+    "bytes": 1116,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_velocity/seed_99/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/ablation/no_velocity/seed_99/val_metrics.json": {
+    "group": "research",
+    "sha256": "4d01ce276ec3c43fee471091ebcdf900aaec0740a9fcc9e30339bfa751f75c52",
+    "bytes": 1147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/ablation/no_velocity/seed_99/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm/seed_123/history.csv": {
+    "group": "research",
+    "sha256": "9c0085234ec2e5b849afb33d74366816644c114fbc973d7aff673756bce89b4a",
+    "bytes": 17718,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm/seed_123/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm/seed_123/summary.json": {
+    "group": "research",
+    "sha256": "4f35614a9a86d50e73706616cf1523ef259e99ff76ec3a33c4bede88f5e9b70d",
+    "bytes": 431,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm/seed_123/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm/seed_123/val_metrics.json": {
+    "group": "research",
+    "sha256": "36056ba0e15c7b3d416dfabbbf17a2d61bab795e6589dbb51eb73f7d3211e412",
+    "bytes": 1205,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm/seed_123/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm/seed_2026/history.csv": {
+    "group": "research",
+    "sha256": "d60e8939cfc43bace33754519b4e83d4cccf6ab711820ca0da7586d6f396c7cc",
+    "bytes": 15888,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm/seed_2026/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm/seed_2026/summary.json": {
+    "group": "research",
+    "sha256": "03cf8679c1eb7fde0bb6a8f241dc68331a76ee6860e8d94003c3a61d766d11a9",
+    "bytes": 432,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm/seed_2026/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm/seed_2026/val_metrics.json": {
+    "group": "research",
+    "sha256": "f6e97fb9af05ac02dc845d90b504a07d653630ed66cd848b18782468341a576d",
+    "bytes": 1145,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm/seed_2026/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm/seed_42/history.csv": {
+    "group": "research",
+    "sha256": "3ac87baee248bd79737614965c8e635a70bebdcb0126cc4f6bf417cc7e6dcdc8",
+    "bytes": 14878,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm/seed_42/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm/seed_42/summary.json": {
+    "group": "research",
+    "sha256": "be95b7de0f801ec481ee6a7ac2e9f59d91e3012dd3275ed73a3db2722fc52a15",
+    "bytes": 430,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm/seed_42/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm/seed_42/val_metrics.json": {
+    "group": "research",
+    "sha256": "2ae0fd0c74d919ec01bba20402d0241ccc67403326d380f60844d7650c9283a9",
+    "bytes": 1203,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm/seed_42/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm/seed_7/history.csv": {
+    "group": "research",
+    "sha256": "f117380260206057bf3d677d12290062382195dc78dd63fe05fa869ffb47b12f",
+    "bytes": 17740,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm/seed_7/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm/seed_7/summary.json": {
+    "group": "research",
+    "sha256": "5a57886331d9f886f73c2b6517fdc8186c0e56f54b9371df95ad9e4df2715e61",
+    "bytes": 429,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm/seed_7/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm/seed_7/val_metrics.json": {
+    "group": "research",
+    "sha256": "1aba63f3f3a533f13f58f1d6a5e890af4cdb0392ece10567c951203152041265",
+    "bytes": 1142,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm/seed_7/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm/seed_99/history.csv": {
+    "group": "research",
+    "sha256": "d5a0a575472db89368d5d84101778fea8b4963379378745bbc02e278a9e80502",
+    "bytes": 17142,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm/seed_99/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm/seed_99/summary.json": {
+    "group": "research",
+    "sha256": "790c87fcca332bfb561f3fbd860c223c76ded2fc98b5f15386ebd9dcb8418f09",
+    "bytes": 430,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm/seed_99/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm/seed_99/val_metrics.json": {
+    "group": "research",
+    "sha256": "bf03a9910673e069fe5e7d39dc2b52fd9332d24c6683c2d5f1ced4a02c5ec515",
+    "bytes": 1205,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm/seed_99/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v2/seed_123/history.csv": {
+    "group": "research",
+    "sha256": "020e9a73f5d760f65846c5408384cf9b5367059c031535abff69baa528071956",
+    "bytes": 8354,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v2/seed_123/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v2/seed_123/summary.json": {
+    "group": "research",
+    "sha256": "8d7a3234c3cf55a2ec874b16a698db8bbfe06f72b1c8ed5e7eda9f6c1eaf1a2a",
+    "bytes": 435,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v2/seed_123/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v2/seed_123/val_metrics.json": {
+    "group": "research",
+    "sha256": "64674f7bc72c13d694f19bf365969a5666ed19e29d9f14a7fb0aaa85cd22f4b1",
+    "bytes": 1191,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v2/seed_123/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v2/seed_2026/history.csv": {
+    "group": "research",
+    "sha256": "b8815254c3b97156289f630aae980ea52ca04bf69dac92ec5d3aea4f77b4cf9f",
+    "bytes": 6618,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v2/seed_2026/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v2/seed_2026/summary.json": {
+    "group": "research",
+    "sha256": "c92d05d08f296b9832f97bb42e360ca5d57f51a0a2dafcba61ae3eb8ed92c9b8",
+    "bytes": 435,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v2/seed_2026/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v2/seed_2026/val_metrics.json": {
+    "group": "research",
+    "sha256": "fa42ae4bab50cd2a6946f48028430624e0a42dfa4939c474c379ae3814ccbfc5",
+    "bytes": 1147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v2/seed_2026/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v2/seed_42/history.csv": {
+    "group": "research",
+    "sha256": "8b3b6144d4d70649dd7839e21ccddc78f2c7399e9b36c93a60b3f7c231d28b00",
+    "bytes": 7696,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v2/seed_42/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v2/seed_42/summary.json": {
+    "group": "research",
+    "sha256": "ae63b6b256bf393d7ea770c4d54a4064de10e6cb9b5e35a1200eba4b8f1d438e",
+    "bytes": 433,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v2/seed_42/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v2/seed_42/val_metrics.json": {
+    "group": "research",
+    "sha256": "c5347080ad849edfd2b39baef730da81a2b85e2351f53d6e790f87f940e985ff",
+    "bytes": 1190,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v2/seed_42/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v2/seed_7/history.csv": {
+    "group": "research",
+    "sha256": "0ac159ac79d795c61393846373f1f09775df853e4df1fed533c0b064e8ae80e2",
+    "bytes": 6832,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v2/seed_7/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v2/seed_7/summary.json": {
+    "group": "research",
+    "sha256": "daf9e7a43f6712876af43d9d301448aef9c07d1b73992a2d5cea74e635f4f65a",
+    "bytes": 431,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v2/seed_7/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v2/seed_7/val_metrics.json": {
+    "group": "research",
+    "sha256": "fb896345c915e60a2877abfa2ef8c9bcdd16d45f69ed1f361973a7596b505cc6",
+    "bytes": 1148,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v2/seed_7/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v2/seed_99/history.csv": {
+    "group": "research",
+    "sha256": "71667ad5574b4840b747e09c4541607d1fe3b6c10bd975a01982905bc0997599",
+    "bytes": 7466,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v2/seed_99/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v2/seed_99/summary.json": {
+    "group": "research",
+    "sha256": "a12aac17ffa7136c01e4e68150927520650d9121fec036a8710a22ad9b64bddd",
+    "bytes": 432,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v2/seed_99/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v2/seed_99/val_metrics.json": {
+    "group": "research",
+    "sha256": "d6ee3d0194c3f0e7aead8a6f9270390dced874b9b8888da399ef5ac928e6dea6",
+    "bytes": 1147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v2/seed_99/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v3/seed_123/history.csv": {
+    "group": "research",
+    "sha256": "08e23dba5dae5b37736746164ba0d17ad046779144ebf5d8580c666345bb79ef",
+    "bytes": 6822,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v3/seed_123/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v3/seed_123/summary.json": {
+    "group": "research",
+    "sha256": "4812295e330f4d384caa7594e9ea1bdc9a9c1a162c4a89c9634a7fd870d6d71a",
+    "bytes": 436,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v3/seed_123/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v3/seed_123/val_metrics.json": {
+    "group": "research",
+    "sha256": "d0e3b4bc7a0443032f4f378e1bda8fe335595777756d14cbb2fd805619470b8f",
+    "bytes": 1145,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v3/seed_123/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v3/seed_2026/history.csv": {
+    "group": "research",
+    "sha256": "77c2d873603f7946a7722f8fcd841691b435b39f303ded54649931cf47bed9dd",
+    "bytes": 4646,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v3/seed_2026/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v3/seed_2026/summary.json": {
+    "group": "research",
+    "sha256": "f35212ff1c11cc1cbbde2db3cc95b49cbab6b8e0bf10dd6ae3d6564776d54d00",
+    "bytes": 435,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v3/seed_2026/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v3/seed_2026/val_metrics.json": {
+    "group": "research",
+    "sha256": "f2b279ace79e409373c5712dbb2a39ba84da16dd088f17e79fbf6e0407e4176b",
+    "bytes": 1147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v3/seed_2026/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v3/seed_42/history.csv": {
+    "group": "research",
+    "sha256": "1aa8113df009e9710c20dc72ada7a0611e60140dd45ceb7729b0e6016c5e5c80",
+    "bytes": 5950,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v3/seed_42/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v3/seed_42/summary.json": {
+    "group": "research",
+    "sha256": "cac99a2ae6a5fb620949aeb3ba5100b419dd6dcc782b5a516335ad1230f05a80",
+    "bytes": 435,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v3/seed_42/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v3/seed_42/val_metrics.json": {
+    "group": "research",
+    "sha256": "5a7d2cff6180df87d0e996292497c0df9dfa3c44e5f2691c792fab90ca1f2d02",
+    "bytes": 1147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v3/seed_42/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v3/seed_7/history.csv": {
+    "group": "research",
+    "sha256": "44e08260fb9ed10c693ba42a17976e9d58eef0bb9f9f3fac72f5631dc6a16998",
+    "bytes": 5969,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v3/seed_7/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v3/seed_7/summary.json": {
+    "group": "research",
+    "sha256": "bec1fe6fef7db97eb633d7a31367648d71c48f5bcd4eb338f3a5f967d179ab23",
+    "bytes": 434,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v3/seed_7/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v3/seed_7/val_metrics.json": {
+    "group": "research",
+    "sha256": "4a29d2b3785c740cf974707cd30bbdaf1e99cad28d3bfb527357622c62aea902",
+    "bytes": 1148,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v3/seed_7/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v3/seed_99/history.csv": {
+    "group": "research",
+    "sha256": "b35a20373d0fdc441dacc63d3e2f388ef01f42ac582f16136a00973e8e404ab7",
+    "bytes": 6129,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v3/seed_99/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v3/seed_99/summary.json": {
+    "group": "research",
+    "sha256": "0c652e7e547530159e887085751b86ce59685763b367415b07f448d2b480b47c",
+    "bytes": 435,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v3/seed_99/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/lstm_v3/seed_99/val_metrics.json": {
+    "group": "research",
+    "sha256": "681dc0c804978e7d0c79aa644ffd19baeac03ea4e3d00fbb2ee9bfbf3cbde0e2",
+    "bytes": 1147,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/lstm_v3/seed_99/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp/seed_123/history.csv": {
+    "group": "research",
+    "sha256": "ca1e05ea46d94a6bcb81a7474e9c02dd1520f4f2298d60890bc4b527793fc321",
+    "bytes": 5801,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp/seed_123/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp/seed_123/summary.json": {
+    "group": "research",
+    "sha256": "003b7d59717dbc252f9936364c8983d6d6ecc917de5054aed02ec47765c13a28",
+    "bytes": 431,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp/seed_123/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp/seed_123/val_metrics.json": {
+    "group": "research",
+    "sha256": "35380358cd16ddca0f21ba1e716b3f7b3016a80e68c561efd3051ed7fa74c3d7",
+    "bytes": 1165,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp/seed_123/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp/seed_2026/history.csv": {
+    "group": "research",
+    "sha256": "5f7fabed8c24de59e89999170b07405fe35a24cf0b9d84e16c928a02b2601f05",
+    "bytes": 5584,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp/seed_2026/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp/seed_2026/summary.json": {
+    "group": "research",
+    "sha256": "2a6d5242888f1634c5524dbdfa96cc43422912dd7835c86746ecc0a1ad77a51a",
+    "bytes": 433,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp/seed_2026/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp/seed_2026/val_metrics.json": {
+    "group": "research",
+    "sha256": "f28da32d006fbc05e4440ada26c5cb60fac3b9e203ec050c5183a5755c1f2548",
+    "bytes": 1164,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp/seed_2026/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp/seed_42/history.csv": {
+    "group": "research",
+    "sha256": "1655354c0d98193bb962afd486893f26f5407ffa0a369caea688844be9a82393",
+    "bytes": 4992,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp/seed_42/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp/seed_42/summary.json": {
+    "group": "research",
+    "sha256": "de72ca8ada604320b33157a231e36d7a7f7434fa482f3fbe6ea58a6b01c0a9b2",
+    "bytes": 432,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp/seed_42/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp/seed_42/val_metrics.json": {
+    "group": "research",
+    "sha256": "1cfccb938499b63da82872f981307015a10ec97b2e8bc50e1a78ad8a09360d05",
+    "bytes": 1165,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp/seed_42/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp/seed_7/history.csv": {
+    "group": "research",
+    "sha256": "3422a4dde79b1823e7624fb0b34a4da171782f14aaa7f71d6650fe2975a99250",
+    "bytes": 5099,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp/seed_7/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp/seed_7/summary.json": {
+    "group": "research",
+    "sha256": "b70f20e5dc73d16ebda18acb41ea8e1dacba8e897b7b4fe668f6b3a078e5e946",
+    "bytes": 431,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp/seed_7/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp/seed_7/val_metrics.json": {
+    "group": "research",
+    "sha256": "09a090868753407c4bb9da869434defa005bb9826d9c52ba83affdcd61f6fef3",
+    "bytes": 1164,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp/seed_7/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp/seed_99/history.csv": {
+    "group": "research",
+    "sha256": "3b14e231f67f4341f46ea0004686b0c398337b63db9712f6cde2c4b2b6c7202e",
+    "bytes": 5283,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp/seed_99/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp/seed_99/summary.json": {
+    "group": "research",
+    "sha256": "0c920efe74973bc23a057ccb6c186384a7c89a69ca2f9710dd09a5ecc7288b0e",
+    "bytes": 431,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp/seed_99/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp/seed_99/val_metrics.json": {
+    "group": "research",
+    "sha256": "6b9b67d28409c9bb636444abfbdb7ca9ecf158f0b15609c4111a59c6f8dab14b",
+    "bytes": 1165,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp/seed_99/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v2/seed_123/history.csv": {
+    "group": "research",
+    "sha256": "9f1af0982967677da7f2b67cb7d93511987f2bcea83145f0015b40114f6d6c09",
+    "bytes": 3834,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v2/seed_123/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v2/seed_123/summary.json": {
+    "group": "research",
+    "sha256": "8563bf2f0a064910419df7de6c5c37ed86d944d5188f29d8c93b1be69a7d39e1",
+    "bytes": 434,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v2/seed_123/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v2/seed_123/val_metrics.json": {
+    "group": "research",
+    "sha256": "19a885e46e65de0c68dc604fec0ac12cd5cf4d664e220bede93dbc73522a68df",
+    "bytes": 1164,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v2/seed_123/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v2/seed_2026/history.csv": {
+    "group": "research",
+    "sha256": "001d8561eb76baf7949e27e8bd6d16074a7a4b68332ea79311abb0a362c8f708",
+    "bytes": 5139,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v2/seed_2026/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v2/seed_2026/summary.json": {
+    "group": "research",
+    "sha256": "985b615229edf40f031a1f5044a3b4668b75ed1a6533fa5e25046b001ffe35fb",
+    "bytes": 436,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v2/seed_2026/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v2/seed_2026/val_metrics.json": {
+    "group": "research",
+    "sha256": "82226830b97b3c9e7e44b4c48acc3d2b52899c8aeb799fa61ccdae2d113c013a",
+    "bytes": 1205,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v2/seed_2026/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v2/seed_42/history.csv": {
+    "group": "research",
+    "sha256": "0e71c85348916fa712abb3e2edc95db6acba5ca760167456e28c5a9f5c3f0290",
+    "bytes": 6023,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v2/seed_42/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v2/seed_42/summary.json": {
+    "group": "research",
+    "sha256": "14773d2569a4e3e7774c2c7b08b9600920273f9f97182e5b8da2398902207330",
+    "bytes": 434,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v2/seed_42/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v2/seed_42/val_metrics.json": {
+    "group": "research",
+    "sha256": "30a29598d539431d3d518c0a5aea4503284b67144fadbca7c5051a32c0fb4301",
+    "bytes": 1164,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v2/seed_42/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v2/seed_7/history.csv": {
+    "group": "research",
+    "sha256": "96ef8f7a8f8a2a6a584506a65fea47f06a38439a3af4f697a9dbd27b33c27816",
+    "bytes": 6763,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v2/seed_7/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v2/seed_7/summary.json": {
+    "group": "research",
+    "sha256": "9d08352444fdd50d815f55090abbf66f9ed6bd2a1fa4cae34a6ad86140cfef82",
+    "bytes": 433,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v2/seed_7/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v2/seed_7/val_metrics.json": {
+    "group": "research",
+    "sha256": "5360b572358736b6e11c94353e7c9044c4d33e9181e0c603163082556071bb5a",
+    "bytes": 1165,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v2/seed_7/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v2/seed_99/history.csv": {
+    "group": "research",
+    "sha256": "dfb59da583bc6c09e8da4f2221bca06f6edf29be9aae83abb8c7727bf076235a",
+    "bytes": 5910,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v2/seed_99/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v2/seed_99/summary.json": {
+    "group": "research",
+    "sha256": "159c0f1c1b9c8431aaa2a5b641eddbc3950b16282c5ec5a8f8d7b3106b27d8c7",
+    "bytes": 434,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v2/seed_99/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v2/seed_99/val_metrics.json": {
+    "group": "research",
+    "sha256": "e2de10e52add414924fb6be1fa8ef0ae1db440daf7e8a3f17449e549ad149334",
+    "bytes": 1164,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v2/seed_99/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v3/seed_123/history.csv": {
+    "group": "research",
+    "sha256": "602f2d4035aa03f295870d5197990b88d432cb14562201ea49e121345d244236",
+    "bytes": 7034,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v3/seed_123/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v3/seed_123/summary.json": {
+    "group": "research",
+    "sha256": "c6781c531ced2b3ac530be4499bd0f892a33d4f72d1f751cb5f83fc59a0679d7",
+    "bytes": 435,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v3/seed_123/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v3/seed_123/val_metrics.json": {
+    "group": "research",
+    "sha256": "697edc1e51ed3e4d09185bdfbe8075269e6a5c383455abf5ad0888f5e39c09fc",
+    "bytes": 1164,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v3/seed_123/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v3/seed_2026/history.csv": {
+    "group": "research",
+    "sha256": "8ea5a9f5a70c903f5319f100e0140f84c5d218ef9e0490d88d5d62c1f136c30e",
+    "bytes": 10395,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v3/seed_2026/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v3/seed_2026/summary.json": {
+    "group": "research",
+    "sha256": "aa4ed3eedce10e82a34f5cefcfa5c72cfaf794a6cdf8594c24eea950cdb23833",
+    "bytes": 436,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v3/seed_2026/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v3/seed_2026/val_metrics.json": {
+    "group": "research",
+    "sha256": "a4b634f5e3e0748d66331f355caa8bfeafaa8a20e2c5d113151884779e88b7b1",
+    "bytes": 1121,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v3/seed_2026/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v3/seed_42/history.csv": {
+    "group": "research",
+    "sha256": "ac3f0cf2aeb84cccb7d1ba422da60ff8eed25703f42141db3069d0ed1caee3cb",
+    "bytes": 9804,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v3/seed_42/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v3/seed_42/summary.json": {
+    "group": "research",
+    "sha256": "72707425b4ddb314970d303871fd44656b7dff063abf9f06245b424ac0dd446c",
+    "bytes": 435,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v3/seed_42/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v3/seed_42/val_metrics.json": {
+    "group": "research",
+    "sha256": "90699299fcca946241a5eea2a1165d20133b1f6bcd341ebeb6c15b9a7fe11cd5",
+    "bytes": 1122,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v3/seed_42/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v3/seed_7/history.csv": {
+    "group": "research",
+    "sha256": "94ca3f8b1ec66a8301575902f684fe87f4b22e9dd6785b4e6e5a4ac3ea88130c",
+    "bytes": 10036,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v3/seed_7/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v3/seed_7/summary.json": {
+    "group": "research",
+    "sha256": "91807fe63a9ebc7502e6cea1f6bd08ede1d13f96364b4aebc042c43975a0dd5e",
+    "bytes": 434,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v3/seed_7/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v3/seed_7/val_metrics.json": {
+    "group": "research",
+    "sha256": "e86ded41526c0518d73414a0e22c689e4a2218f9e4a7d600ae8332a7286a9ce6",
+    "bytes": 1163,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v3/seed_7/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v3/seed_99/history.csv": {
+    "group": "research",
+    "sha256": "6425a015773330d6bd97397ba4612e3f371c9e30d1ef654690867ab788ab5f02",
+    "bytes": 9276,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v3/seed_99/history.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v3/seed_99/summary.json": {
+    "group": "research",
+    "sha256": "7f630b2537f266f62c1c9b708c8c88a5bb58dfa85d214b5d151e193e10882364",
+    "bytes": 434,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v3/seed_99/summary.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/mlp_v3/seed_99/val_metrics.json": {
+    "group": "research",
+    "sha256": "546d3389ea5c767641b36acdf9f2f4c2e0de7f8b891ea8dfc0a135988c2069ff",
+    "bytes": 1165,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/mlp_v3/seed_99/val_metrics.json",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/runs.csv": {
+    "group": "research",
+    "sha256": "6244cee585c9cff8d0efd415091d5b98017642cb1363ca9a931d14f47a0a60f5",
+    "bytes": 7855,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/runs.csv",
+    "policy": "repository",
+    "access": "git"
+  },
+  "results/dataset_v2/multi_seed/summary.csv": {
+    "group": "research",
+    "sha256": "d8bd61c16c89b2ca5c0a938d7ef4a7c4bad341f3103a517b8f416d6bc8584c92",
+    "bytes": 2298,
+    "source": "https://github.com/Yusuf5825/ErgoLift-AI/blob/main/results/dataset_v2/multi_seed/summary.csv",
+    "policy": "repository",
+    "access": "git"
   }
 }

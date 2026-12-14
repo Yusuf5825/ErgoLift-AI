@@ -2,7 +2,7 @@
 
 15 Aralık 2026 · Windows x64 · Python 3.12.11 · torch 2.6.0+cu124
 
-**Durum** Yerel inceleme sürümü hazır. Uzak depo oluşturulmadı, push ve eğitim yapılmadı. Tarayıcıyla etkileşimli kabul deneyi, dağıtım izinleri ve lisans kararı açık kaldı.
+**İlk inceleme sırasındaki durum** Yerel inceleme sürümü hazır. Uzak depo oluşturulmadı, push ve eğitim yapılmadı. Tarayıcıyla etkileşimli kabul deneyi, dağıtım izinleri ve lisans kararı açık kaldı.
 
 ## Koruma ve kapsam
 
@@ -43,6 +43,6 @@ Tarayıcıdan yerel sunucuya bağlantı zaman aşımına uğradı. Gerçek taray
 
 [Dosya listesi](GITHUB_FILES.txt) Git ağacındaki yolları gösterir. Gizli anahtar örüntüsü, kişisel Windows yolları, özel video, arşiv, ağırlık ve önbellek kontrolleri uygulandı. İki araştırma notebook’unda özgün örnekleri seçen takma video numaraları korunuyor. Ham kayıtlar ve kimlik eşleme tabloları pakette yok. Otomatik tarama lisans veya gizlilik onayı yerine geçmez.
 
-Üçüncü taraf ağırlıkların dağıtım izinleri teyit edilene kadar yerel geri yüklemeyi kullanın. CLIP dosyası yaklaşık 354 MB. Dağıtım izni verilirse büyük dosyalar için GitHub Releases veya LFS planlanabilir. Akademik ağırlıkların paylaşımı da veri kullanım koşulları ve proje sahibinin onayına bağlıdır. Ana README’de akademik raporun henüz eklenmediği belirtilmiştir.
+Üçüncü taraf ağırlıkların dağıtım izinleri teyit edilene kadar yerel geri yüklemeyi kullanın. CLIP dosyası yaklaşık 354 MB. Dağıtım izni verilirse büyük dosyalar için GitHub Releases veya LFS planlanabilir. Akademik ağırlıkların paylaşımı da veri kullanım koşulları ve proje sahibinin onayına bağlıdır. İlk incelemeden sonra [akademik rapor](docs/ErgoLift-AI.pdf) depoya eklendi.
 
 Yayın öncesi Git kontrolleri için `git status --short --branch`, `git diff --check main...HEAD`, `git diff --stat main...HEAD` ve `git log --oneline main..HEAD` kullanılabilir. Çalışma dalı yerelde tutuldu.

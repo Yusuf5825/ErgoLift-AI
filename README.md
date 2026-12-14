@@ -1,10 +1,17 @@
 # ErgoLift AI
 
-**Video tabanlı yük kaldırma analizi · Derin öğrenme dönem projesi**
+**[Akademik raporu oku · PDF, 16 sayfa](docs/ErgoLift-AI.pdf)** · [Tam metni indir](https://github.com/Yusuf5825/ErgoLift-AI/raw/refs/heads/main/docs/ErgoLift-AI.pdf)
 
-ErgoLift AI, videoda bir kişinin yük kaldırdığı zaman aralığını arar ve hareketi **Squat**, **Semi-squat** veya **Stoop** olarak sınıflandırır. Motion Lab, klibi iskelet ve açı grafikleriyle birlikte oynatır. Model laboratuvarı aynı hareketler üzerinde farklı sınıflandırıcıların kararlarını karşılaştırır.
+*İnsan-nesne etkileşimi ve zamansal derin öğrenme ile video tabanlı yük kaldırma tekniklerinin tespiti ve sınıflandırılması*
+Yusuf Demir · Derin Öğrenme Dersi Dönem Projesi · Aralık 2026
 
-> **Sonucun kapsamı** Sabit Angles Only / seed 7 modeli, önceden hazırlanmış 23 test klibinin 23’ünü doğru sınıflandırdı. Bu ölçüm ham videodan hareket bulmayı, kişi takibini veya nesne doğrulamayı kapsamaz. Uçtan uca sistem doğruluğu bu deneyden hesaplanamaz.
+## Araştırma özeti
+
+ErgoLift AI, tek kameradan alınan videoda yük kaldırma anlarını bulur ve hareketleri **Squat**, **Semi-squat** veya **Stoop** olarak sınıflandırır. Sistem, boş elle eğilme ile yük kaldırmayı ayırt etmek için kişinin duruşunu, bilek hareketini ve nesnenin izlediği yolu birlikte değerlendirir.
+
+**151 klipte 12 model varyantı**, beş farklı rastgele başlangıç değeriyle toplam 60 deneyde karşılaştırıldı. Doğrulama sonuçlarına göre seçilen **GRU + Temporal Attention / Angles Only**, dört açı ve dört geçerlilik maskesi kullanıyor. Beş koşuda ortalama macro F1 doğrulamada **%95,82**, testte **%88,41** oldu. En yüksek ortalama test macro F1 değerini **%92,46** ile sade GRU elde etti.
+
+> **23/23 neyi gösteriyor?** Seçilen seed 7 modeli, iki katılımcıya ait 23 test klibinin tamamını doğru sınıflandırdı. Ham videoda kaldırma olaylarını bulma ve nesne etkileşimini doğrulama başarısı bağımsız bir testte henüz ölçülmedi.
 
 [Deney kayıtları](benchmark_data/) · [Araştırma defterleri](research/notebooks/) · [Dosya doğrulama](config/artifacts.json) · [Teknik rapor](REFACTOR_REPORT.md)
 
@@ -36,7 +43,15 @@ Yeni uygulama, raporlama, eğitim, değerlendirme, veri işleme ve deney modüll
 
 ## Veri seti ve ön işleme
 
-V2, SafeLift ve özel kayıtları içeren işleme sürecinin gözden geçirilmiş sürümüdür. Yerel manifestlerde bölümler arasında ortak video veya katılımcı kimliği görülmedi.
+V2 için SAFELIFT’in 182 kaydından 86’sı ve proje kapsamında çekilen 67 videodan 65’i seçildi. Araştırmacı, 151 klibin hareket aralıklarını yeniden inceledi. Etiketler bağımsız uzman doğrulamasından geçmedi.
+
+| Kaynak | Squat | Semi-squat | Stoop | Toplam |
+|---|---:|---:|---:|---:|
+| SAFELIFT | 21 | 45 | 20 | 86 |
+| Yerel çekimler | 24 | 15 | 26 | 65 |
+| **Toplam** | **45** | **60** | **46** | **151** |
+
+Veri katılımcı bazında ayrıldı. Yerel manifestlerde bölümler arasında ortak video veya katılımcı kimliği görülmedi.
 
 | Bölüm | Video | Katılımcı kimliği |
 |---|---:|---:|
@@ -45,7 +60,7 @@ V2, SafeLift ve özel kayıtları içeren işleme sürecinin gözden geçirilmi�
 | Test | 23 | 2 |
 | Toplam | 151 | 19 |
 
-Pozlardan eklem açıları, yer değiştirme ve hız özellikleri çıkarılır. 60 adıma örneklenen dizilerde 12 özellik ve 12 geçerlilik maskesi bulunur. Eğitim bölümünün ölçekleyicisi sabit tutulur. [V2 özeti](data/dataset_v2/build_summary.json) bir etiket değişikliği ve 87 pending_quality kaydı bildirir. Bu alanın anlamı araştırma kayıtlarıyla birlikte değerlendirilmelidir.
+Pozlardan eklem açıları, yer değiştirme ve hız özellikleri çıkarılır. 60 adıma örneklenen dizilerde 12 özellik ve 12 geçerlilik maskesi bulunur. Eğitim bölümünün ölçekleyicisi sabit tutulur. [V2 özeti](data/dataset_v2/build_summary.json) bir etiket değişikliği ve 87 pending_quality kaydı bildirir. Kalite işareti, inceleme kararı bekleyen veya poz ve özellik kapsamı açısından kontrol gerektiren kayıtları gösterir. Bu 87 kayıt veri kümesinden çıkarılmadı. Ortalama özellik kapsamı %98,33 olsa da beş videoda diz açısı hiç ölçülemedi. Geçerlilik maskeleri eksik ölçümü gerçek sıfırdan ayırır.
 
 ## Mimariler, ablation ve beş seed
 
@@ -71,6 +86,8 @@ Aynı bölümlerde 42, 123, 2026, 7 ve 99 seed değerleriyle toplam 60 eğitim k
 [Doğrulama](benchmark_data/validation_summary.csv) · [Test](benchmark_data/test_summary.csv) · [V1 ve V2](results/dataset_v2/comparison.csv) · [Ablation](results/dataset_v2/ablation/comparison.csv) · [Karışıklık matrisleri](benchmark_data/classification_reports.json)
 
 ### Nihai seçim
+
+Raporda açıklanan seçim test sonuçları görülmeden yapıldı. Angles Only ve No Mask beş koşunun her birinde %95,82 doğrulama macro F1 elde etti. Angles Only daha düşük ortalama doğrulama kaybıyla (0,244 ve 0,263) ve zaman adımı başına 12 yerine 8 girdiyle öne çıktı. Seed 7, bu varyantta en düşük doğrulama kaybını verdi (0,235184).
 
 Model laboratuvarı her varyant için önce en yüksek doğrulama macro F1 değerini, eşitlikte düşük doğrulama kaybını, ardından küçük seed değerini kullanır. Sabit model [primary_model.json](benchmark_data/primary_model.json) ile belgelenmiştir. Angles Only, diz ve kalça fleksiyonu ile gövde ve uyluk eğimini, bunlara ait dört maskeyle birlikte kullanır. Beş koşunun test ortalaması tek bir checkpoint’in skorundan farklıdır. Test ortalaması daha yüksek olan GRU’ya sonradan geçilmemiştir.
 
@@ -113,9 +130,7 @@ Depoda kod, yapılandırma, özet tablolar ve eğitim kayıtları bulunur. Video
 
 Alternatif olarak `python -m streamlit run src/demo_app_final.py --server.address 127.0.0.1` komutunu kullanın. Başlatıcı yalnızca yerel adrese bağlanır. Yüklenen dosyalar ve analiz sonuçları results/video_library altında kalıcıdır. Bu kayıtları paylaşmayın. Arşivden açma kayıtlı sonucu kullanır. Yeni videoda modellerin birbirine katılma oranı, doğruluk ölçüsü değildir.
 
-### Uygulama ekran görüntüleri
-
-Tarayıcı bağlantısı doğrulanamadığı için ekran görüntüsü eklenmedi. İzinli örnekle hareket ekranı ve kişisel kayıt içermeyen karşılaştırma ekranı belgelenmelidir.
+[Raporun 15. sayfasındaki Şekil 12](docs/ErgoLift-AI.pdf#page=15), video, iskelet ve grafiklerin ortak zaman ekseninde gösterildiği geliştirme ekranını içerir.
 
 ## Eğitim ve değerlendirme
 
@@ -152,10 +167,13 @@ node tests/player.cjs
 
 ## Sınırlılıklar ve akademik rapor
 
-İki test katılımcısı ve aynı bölümlerin tekrarı genelleme yorumunu sınırlar. Örtüşme, kamera açısı ve nesne görünürlüğü ayrı hata kaynaklarıdır. Üç teknik sınıfı üzerinden yaralanma riski çıkarımı yapılmaz. [Doğrulama raporu](REFACTOR_REPORT.md) yazılım kontrollerini belgeler. Akademik dönem raporunun dosyası bulunamadı.
+İki test katılımcısı ve aynı bölümlerin tekrarı genelleme yorumunu sınırlar. Örtüşme, kamera açısı ve nesne görünürlüğü ayrı hata kaynaklarıdır. Üç teknik sınıfı üzerinden yaralanma riski çıkarımı yapılmaz. [Doğrulama raporu](REFACTOR_REPORT.md) yazılım kontrollerini belgeler.
+
+**Rapor sonrası güncelleme** · [Özgün PDF’nin](docs/ErgoLift-AI.pdf) son sayfasında eksik olduğu belirtilen eğitim geçmişleri artık [60 koşunun klasörlerinde](results/dataset_v2/multi_seed/) `history.csv` adıyla bulunuyor. PDF, hazırlandığı tarihteki hâliyle yayımlandı.
 
 ## Kaynakça ve lisans durumu
 
+- [SAFELIFT veri seti](https://zenodo.org/records/18243098) · Raporda belirtilen lisans CC BY-NC-SA 4.0 (kaynak 12).
 - [Projenin deney kayıtları](results/dataset_v2/multi_seed/) ve [V2 yöntemi](docs/history/README_V2.md)
 - [Ultralytics](https://github.com/ultralytics/ultralytics), [ByteTrack](https://github.com/ifzhang/ByteTrack), [YOLO-World](https://github.com/AILab-CVC/YOLO-World)
 - [CLIP bağımlılığının sabit sürümü](https://github.com/ultralytics/CLIP/tree/7ffa84b3bfa40c42ecc1c77147a855e69cb2dd40), [PyTorch](https://pytorch.org/), [Streamlit](https://streamlit.io/)

@@ -14,6 +14,7 @@ config/action_v3_optimized.json
 config/artifacts.json
 data/dataset_v2/build_summary.json
 demo/demo.py
+docs/ErgoLift-AI.pdf
 docs/history/README_ACTION_V3.md
 docs/history/README_ADAPTIVE.md
 docs/history/README_DEMO.md

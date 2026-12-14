@@ -1,6 +1,7 @@
 .gitattributes
 .github/workflows/ci.yml
 .gitignore
+FINAL_AUDIT.md
 GITHUB_FILES.txt
 README.md
 REFACTOR_REPORT.md

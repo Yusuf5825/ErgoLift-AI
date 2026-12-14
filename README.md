@@ -13,7 +13,7 @@ ErgoLift AI, tek kameradan alınan videoda yük kaldırma anlarını bulur ve ha
 
 > **23/23 neyi gösteriyor?** Seçilen seed 7 modeli, iki katılımcıya ait 23 test klibinin tamamını doğru sınıflandırdı. Ham videoda kaldırma olaylarını bulma ve nesne etkileşimini doğrulama başarısı bağımsız bir testte henüz ölçülmedi.
 
-[Deney kayıtları](benchmark_data/) · [Araştırma defterleri](research/notebooks/) · [Dosya doğrulama](config/artifacts.json) · [Teknik rapor](REFACTOR_REPORT.md)
+[Deney kayıtları](benchmark_data/) · [Araştırma defterleri](research/notebooks/) · [Dosya doğrulama](config/artifacts.json) · [Son denetim](FINAL_AUDIT.md) · [İlk teknik rapor](REFACTOR_REPORT.md)
 
 ![Motion Lab geliştirme ekranında senkron video, olay çizelgesi ve eklem açıları](docs/screenshots/sync-player.png)
 
@@ -181,7 +181,7 @@ node tests/player.cjs
 
 ## Sınırlılıklar ve akademik rapor
 
-İki test katılımcısı ve aynı bölümlerin tekrarı genelleme yorumunu sınırlar. Örtüşme, kamera açısı ve nesne görünürlüğü ayrı hata kaynaklarıdır. Üç teknik sınıfı üzerinden yaralanma riski çıkarımı yapılmaz. [Doğrulama raporu](REFACTOR_REPORT.md) yazılım kontrollerini belgeler.
+İki test katılımcısı ve aynı bölümlerin tekrarı genelleme yorumunu sınırlar. Örtüşme, kamera açısı ve nesne görünürlüğü ayrı hata kaynaklarıdır. Üç teknik sınıfı üzerinden yaralanma riski çıkarımı yapılmaz. [Doğrulama raporu](FINAL_AUDIT.md) yazılım kontrollerini belgeler.
 
 [Nihai akademik rapor](docs/ErgoLift-AI.pdf) ve [60 koşunun eğitim geçmişleri](results/dataset_v2/multi_seed/) birlikte incelenebilir. Paylaşım kopyasında yalnızca 15. sayfadaki yüz bulanıklaştırıldı.
 

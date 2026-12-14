@@ -7,7 +7,7 @@ assert not app.exception,app.exception
 assert len(app.file_uploader)==1
 app.radio(key='motion_page').set_value(app.radio(key='motion_page').options[1]).run()
 assert not app.exception,app.exception
-print('metrics',[(m.label,m.value) for m in app.metric][:3])
+print('metrics', ascii([(m.label, m.value) for m in app.metric][:3]))
 assert any(str(m.value)=='12' for m in app.metric)
 app.radio(key='motion_page').set_value(app.radio(key='motion_page').options[0]).run()
 assert not app.exception

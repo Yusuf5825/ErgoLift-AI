@@ -91,50 +91,56 @@ Raporda açıklanan seçim test sonuçları görülmeden yapıldı. Angles Only 
 
 Model laboratuvarı her varyant için önce en yüksek doğrulama macro F1 değerini, eşitlikte düşük doğrulama kaybını, ardından küçük seed değerini kullanır. Sabit model [primary_model.json](benchmark_data/primary_model.json) ile belgelenmiştir. Angles Only, diz ve kalça fleksiyonu ile gövde ve uyluk eğimini, bunlara ait dört maskeyle birlikte kullanır. Beş koşunun test ortalaması tek bir checkpoint’in skorundan farklıdır. Test ortalaması daha yüksek olan GRU’ya sonradan geçilmemiştir.
 
-## Kurulum
+## Kurulum ve ilk çalıştırma
 
-Yerel doğrulama Windows x64 ve Python 3.12.11 üzerinde yapıldı. Yeni bir ortam için PowerShell komutlarını depo kökünde çalıştırın. Var olan çalışan ortamı değiştirmeyin. CLIP sabit Git revizyonundan kurulduğu için Git gerekir.
+Windows x64, Python 3.12.11, Git ve PowerShell ile çalışıldı. Aşağıdaki komutlar yeni bir ortam oluşturur. GPU için `cpu` yerine `cu124` seçin. Mevcut .venv korunur. Python PATH üzerinde değilse `-Python` ile yorumlayıcı yolunu verin.
+
+```powershell
+git clone https://github.com/Yusuf5825/ErgoLift-AI.git
+cd ErgoLift-AI
+.\Setup_ErgoLift.ps1 -Device cpu
+$py = ".\.venv\Scripts\python.exe"
+& $py tools/artifacts.py --download
+.\Start_ErgoLift.ps1
+```
+
+<details>
+<summary>Elle kurulum ve CUDA seçeneği</summary>
 
 ```powershell
 py -3.12 -m venv .venv
 $py = ".\.venv\Scripts\python.exe"
-& $py -m pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu124
-& $py -m pip install -r requirements.txt
+# CPU için ilk satırı, CUDA 12.4 için ikinci satırı kullanın.
+& $py -m pip install -r requirements-torch.txt --index-url https://download.pytorch.org/whl/cpu
+# & $py -m pip install -r requirements-torch.txt --index-url https://download.pytorch.org/whl/cu124
+& $py -m pip install -r requirements.txt -c requirements-torch.txt
+& $py -m pip check
 ```
 
-Yerel referans sürümleri torch 2.6.0+cu124 ve torchvision 0.21.0+cu124. CPU ortamında PyTorch komutundaki cu124 yerine cpu kullanın ve arayüzde CPU seçin. CUDA sonuçlarıyla aynı olasılıkların çıkacağı varsayılmamalıdır. Notebook çalışmaları için requirements-research.txt temel gereksinimleri de içerir. Temiz kurulum sınanmadı.
+Notebook’lar için requirements.txt yerine requirements-research.txt kullanın. PyTorch 2.6.0 ve torchvision 0.21.0 sabittir. CPU ve CUDA olasılıkları farklılaşabilir. Mevcut ortamı değiştirmeden denetlemek için `.\Setup_ErgoLift.ps1 -CheckOnly` kullanın.
 
-## Model ağırlıkları ve veri erişimi
+</details>
 
-Depoda kod, yapılandırma, özet tablolar ve eğitim kayıtları bulunur. Video, bireysel tahmin, ölçekleyici ve ağırlıklar ayrıca sağlanır. Özel dosyalar olmadan model laboratuvarı özet tabloyu açar. Güvenilir, kullanım izni bulunan özgün proje ağacını kullanarak aşağıdaki işlemleri yapabilirsiniz.
+## Ağırlıklar ve araştırma verileri
 
-```powershell
-& $py tools/artifacts.py --from-dir "..\OriginalProject"
-& $py tools/artifacts.py
-```
+[Model paketi](https://github.com/Yusuf5825/ErgoLift-AI/releases/tag/models-v1) · [Dosya envanteri](config/artifacts.json) · [İzinler ve kaynaklar](THIRD_PARTY_NOTICES.md)
 
-Örnek kaynak yolunu kendi yerel kökünüzle değiştirin. Araç 131 dosyayı SHA-256 ile denetler ve mevcut dosyaların üzerine yazmaz. Araştırma grubu, mevcut deneyleri tam olarak tanımak için 60 doğrulama tahmin dosyasını da içerir. Sadece video analizi için ilk komuta `--group app` eklenebilir. Kıyaslama için app ve benchmark grupları birlikte gerekir. Tam araştırma için üç grup ve ilgili özel veriler gerekir. Ham videolar ve kişisel analiz arşivi otomatik taşınmaz.
+| Grup | İçerik | Erişim |
+|---|---|---|
+| A · app | Angles Only seed 7, ölçekleyici, V3 ayarları, iki poz modeli, YOLO-World ve CLIP | `--download --group app` |
+| B · benchmark | Diğer 59 checkpoint, 12 modelin ölçümleri, sınıflandırma raporları | Tüm açık dosyalar için `--download`. Test tensörü, örnek tahminleri ve grup verileri yetki gerektirir. |
+| C · research | Eğitim geçmişleri, ayarlar ve karşılaştırmalar | Git kayıtları açıktır. Eğitim ve doğrulama tensörleri, bölme manifesti ve kişisel tahminler yereldir. |
 
-- Nihai ağırlık `results/dataset_v2/multi_seed/ablation/angles_only/seed_7/best.pt`
-- Ölçekleyici `data/dataset_v2/normalized/scaler.npz`
-- Hareket parametreleri `config/action_v3_optimized.json`
-- Poz ve nesne ağırlıkları depo kökünde, CLIP ise `weights/clip/ViT-B-32.pt` altında tutulur. Ultralytics weights_dir ayarını kontrol edin.
+İndirme aracı dosya boyutu ve SHA-256 değerini kontrol eder. Uyuşmayan dosyanın üzerine yazmaz. `--public` yalnızca açık dosyaları denetler. ZIP’i elle aldıysanız `python tools/artifacts.py --bundle ErgoLift-Models-v1.zip` ile yalnızca 61 proje dosyasını yükleyebilirsiniz. Üçüncü taraf ağırlıkları üreticiden alınır. Yetkili araştırma kopyası için `python tools/artifacts.py --from-dir ../OriginalProject` kullanılabilir. Bu komut arşiv videolarını taşımaz.
 
-## Motion Lab
+## Motion Lab ve Model Laboratuvarı
 
-```powershell
-.\Start_ErgoLift.ps1
-# Başka bir ortam kullanılıyorsa
-.\Start_ErgoLift.ps1 -Python $py -Port 8501
-```
+Başlatıcı varsayılan olarak [yerel arayüzü](http://127.0.0.1:8501) açar. **Hareket analizi** bölümünde izinli bir video seçin. Analiz ve oynatma kopyası results/video_library altında kalır. **Model laboratuvarı** sayfasında videoya gerek olmadan karşılaştırma tablosunu, ablation sonuçlarını ve eğitim eğrilerini görebilirsiniz. **Video üzerinde modeller** sekmesinde arşiv kaydını seçip 12 temsilciyi veya 60 koşuyu karşılaştırın. Karar uyumu doğruluk ölçüsü değildir. Örnek bazlı test analizi ve ayrıntılı kıyaslama PDF’si özel kayıtlara bağlıdır.
 
-Alternatif olarak `python -m streamlit run src/demo_app_final.py --server.address 127.0.0.1` komutunu kullanın. Başlatıcı yalnızca yerel adrese bağlanır. Yüklenen dosyalar ve analiz sonuçları results/video_library altında kalıcıdır. Bu kayıtları paylaşmayın. Arşivden açma kayıtlı sonucu kullanır. Yeni videoda modellerin birbirine katılma oranı, doğruluk ölçüsü değildir.
-
-[Raporun 15. sayfasındaki Şekil 12](docs/ErgoLift-AI.pdf#page=15), video, iskelet ve grafiklerin ortak zaman ekseninde gösterildiği geliştirme ekranını içerir.
 
 ## Eğitim ve değerlendirme
 
-Önce yalnızca yürütme planını inceleyin. Mevcut veriyi korumak için yeni ve boş çıktı yolları kullanın.
+Yetkili araştırma dosyalarını hazırladıktan sonra yalnızca yürütme planını inceleyin. Mevcut veriyi korumak için yeni ve boş çıktı yolları kullanın.
 
 ```powershell
 & $py src/multi_seed_experiment.py --plan-only --output runs/reproduction
@@ -178,4 +184,4 @@ node tests/player.cjs
 - [Ultralytics](https://github.com/ultralytics/ultralytics), [ByteTrack](https://github.com/ifzhang/ByteTrack), [YOLO-World](https://github.com/AILab-CVC/YOLO-World)
 - [CLIP bağımlılığının sabit sürümü](https://github.com/ultralytics/CLIP/tree/7ffa84b3bfa40c42ecc1c77147a855e69cb2dd40), [PyTorch](https://pytorch.org/), [Streamlit](https://streamlit.io/)
 
-Yerel Ultralytics paket metadata kaydı AGPL-3.0 bildiriyor. Proje lisansı seçilmedi. Veri seti, üçüncü taraf ağırlıklar ve özel kayıtların yeniden dağıtım izinleri ayrıca doğrulanmalıdır.
+Proje lisansı henüz seçilmedi. [Üçüncü taraf koşulları ve veri paylaşımı](THIRD_PARTY_NOTICES.md).

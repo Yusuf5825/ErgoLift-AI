@@ -15,6 +15,10 @@ ErgoLift AI, tek kameradan alınan videoda yük kaldırma anlarını bulur ve ha
 
 [Deney kayıtları](benchmark_data/) · [Araştırma defterleri](research/notebooks/) · [Dosya doğrulama](config/artifacts.json) · [Teknik rapor](REFACTOR_REPORT.md)
 
+![Motion Lab geliştirme ekranında senkron video, olay çizelgesi ve eklem açıları](docs/screenshots/sync-player.png)
+
+*Şekil 12 · Nihai raporun 15. sayfasındaki gerçek geliştirme ekranı. Yüz, paylaşım için bulanıklaştırıldı.*
+
 ## Problem ve katkılar
 
 Yerden bir nesne alma ile boş elle eğilme benzer iskelet hareketleri üretebilir. Bu nedenle sistem hareket adaylarını, eldeki nesne kanıtını ve teknik sınıflandırmasını ayrı kaydeder. Birden fazla kişinin bulunduğu videolarda her iz kendi zaman çizelgesine sahiptir. Kaydedilen pozlar farklı ağlarla karşılaştırılırken algılayıcıların tekrar çalışması gerekmez.
@@ -82,6 +86,10 @@ Aynı bölümlerde 42, 123, 2026, 7 ve 99 seed değerleriyle toplam 60 eğitim k
 | No Mask | 0.9582 ± 0.0000 | 0.8745 ± 0.0814 | 88.70% | 25,923 |
 | No Velocity | 0.9496 ± 0.0192 | 0.8649 ± 0.0639 | 87.83% | 26,307 |
 | No Knee | 0.9229 ± 0.0198 | 0.8729 ± 0.1028 | 88.70% | 27,459 |
+
+![Beş başlangıç üzerinden doğrulama ve test macro F1 ortalamaları ve standart sapmaları](docs/screenshots/model-comparison.png)
+
+*Şekil 6 · Nihai rapordaki model ve ablation karşılaştırması.*
 
 [Doğrulama](benchmark_data/validation_summary.csv) · [Test](benchmark_data/test_summary.csv) · [V1 ve V2](results/dataset_v2/comparison.csv) · [Ablation](results/dataset_v2/ablation/comparison.csv) · [Karışıklık matrisleri](benchmark_data/classification_reports.json)
 

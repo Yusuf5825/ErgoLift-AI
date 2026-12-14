@@ -37,7 +37,7 @@ Yerel main dalı sadece koruma kurallarını içeriyor. refactor/ergolift-layout
 
 ## Açık kontroller
 
-Tarayıcıdan yerel sunucuya bağlantı zaman aşımına uğradı. Gerçek tarayıcıda oynatma, ileri geri sarma, tam ekran ve video–grafik uyumu henüz gözle doğrulanmadı. Uygulama ekran görüntüsü eklenmedi. Yeni ham videodan uçtan uca doğruluk, kamera donanımı, temiz ortam kurulumu, eski demolar ve notebook’ların baştan sona çalıştırılması bu sonuçların kapsamı dışında. Yeni ham video denemesi için paylaşım izni olan bir örnek kullanılmalı.
+Tarayıcıdan yerel sunucuya bağlantı zaman aşımına uğradı. Gerçek tarayıcıda oynatma, ileri geri sarma, tam ekran ve video–grafik uyumu henüz gözle doğrulanmadı. İlk incelemede uygulama ekran görüntüsü eklenmemişti. Güncel README nihai rapordaki geliştirme görüntüsünü içerir. Yeni ham videodan uçtan uca doğruluk, kamera donanımı, temiz ortam kurulumu, eski demolar ve notebook’ların baştan sona çalıştırılması bu sonuçların kapsamı dışında. Yeni ham video denemesi için paylaşım izni olan bir örnek kullanılmalı.
 
 ## GitHub’a hazırlık
 

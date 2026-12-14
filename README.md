@@ -183,7 +183,7 @@ node tests/player.cjs
 
 İki test katılımcısı ve aynı bölümlerin tekrarı genelleme yorumunu sınırlar. Örtüşme, kamera açısı ve nesne görünürlüğü ayrı hata kaynaklarıdır. Üç teknik sınıfı üzerinden yaralanma riski çıkarımı yapılmaz. [Doğrulama raporu](FINAL_AUDIT.md) yazılım kontrollerini belgeler.
 
-[Nihai akademik rapor](docs/ErgoLift-AI.pdf) ve [60 koşunun eğitim geçmişleri](results/dataset_v2/multi_seed/) birlikte incelenebilir. Paylaşım kopyasında yalnızca 15. sayfadaki yüz bulanıklaştırıldı.
+[Nihai akademik rapor](docs/ErgoLift-AI.pdf) ve [60 koşunun eğitim geçmişleri](results/dataset_v2/multi_seed/) birlikte incelenebilir. 
 
 ## Kaynakça ve lisans durumu
 
